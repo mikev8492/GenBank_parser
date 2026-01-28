@@ -1,0 +1,3040 @@
+LOCUS       EU170364                 700 bp    DNA     linear   INV 02-DEC-2009
+DEFINITION  Acanthobothrium brevissime 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   EU170364
+VERSION     EU170364.1
+KEYWORDS    .
+SOURCE      Acanthobothrium brevissime
+  ORGANISM  Acanthobothrium brevissime
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 700)
+  AUTHORS   Holland,N.D., Campbell,T.G., Garey,J.R., Holland,L.Z. and
+            Wilson,N.G.
+  TITLE     The Florida amphioxus (Cephalochordata) hosts larvae of the
+            tapeworm Acanthobothrium brevissime: natural history, anatomy and
+            taxonomic identification of the parasite
+  JOURNAL   Acta Zool 90 (1), 75-86 (2009)
+REFERENCE   2  (bases 1 to 700)
+  AUTHORS   Holland,N.D. and Wilson,N.G.
+  TITLE     Molecular identification of larvae of a tetraphyllidean tapeworm
+            (Platyhelminthes: Eucestoda) in a razor clam as an alternative
+            intermediate host in the life cycle of Acanthobothrium brevissime
+  JOURNAL   J. Parasitol. 95 (5), 1215-1217 (2009)
+   PUBMED   19366282
+REFERENCE   3  (bases 1 to 700)
+  AUTHORS   Wilson,N.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-SEP-2007) Marine Biology Research Division, Scripps
+            Institution of Oceanography, La Jolla, CA 92093-0202, USA
+FEATURES             Location/Qualifiers
+     source          1..700
+                     /organism="Acanthobothrium brevissime"
+                     /mol_type="genomic DNA"
+                     /host="Branchiostoma floridae"
+                     /db_xref="taxon:489706"
+                     /dev_stage="larva"
+                     /geo_loc_name="USA: Florida, Tampa"
+                     /note="PCR_primers=fwd_name: 300F, rev_name: ECD2"
+     rRNA            <1..>700
+                     /product="28S ribosomal RNA"
+                     /note="D2 region"
+ORIGIN      
+        1 tgagggaaag ttgaaaagta ctctgaagag agagtaaaca gtacgtgaaa ccgcatgcag
+       61 gtaaacgggt ggcgtcaagc tgcaagctca gaggattcag ccggttagga tgttgtgtat
+      121 gcgcctggcg catctatcag tcggagtatg attggatagt ccactggcaa acggtgggcc
+      181 cggccgcaag gttgggatat gtgtaccggg tgggtgccgg agcatgctat ccgtctatgg
+      241 actgtctagc cggtgcactt tctctgtgct gacaccacga ccggtggtat tgccagtctg
+      301 ctgtgtccaa gtcgtattcg gtcggtcctt gtggccaact gggtgcgatc acaggcaaac
+      361 tcagtatacg gcgcagaggg gtttcggctt ctttgcgtgt tatcggctac tggttgtcaa
+      421 cgggctgcct agtgtttgtt gtaaccgaca ctcgggtggt ctggtggggc atggtggtaa
+      481 gaataactgt gcaaggcacc ggagttatcg gcctcaaatg cactctgcgc ccatgttaca
+      541 agtggtgtat ggcggcgccg ttgctgcctg ctcggtgttg ggtctgattg tcgtgtcgcc
+      601 tgcgcaaagt aggcccggca gtggctcggc tcgaggtggg tagtggatgg cgttgtctgt
+      661 gtggagtgtg gtgggcctaa tagtcagtgg tgtagtgtag
+//
+
+LOCUS       EU170363                 726 bp    DNA     linear   INV 02-DEC-2009
+DEFINITION  Acanthobothrium brevissime 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   EU170363
+VERSION     EU170363.1
+KEYWORDS    .
+SOURCE      Acanthobothrium brevissime
+  ORGANISM  Acanthobothrium brevissime
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 726)
+  AUTHORS   Holland,N.D., Campbell,T.G., Garey,J.R., Holland,L.Z. and
+            Wilson,N.G.
+  TITLE     The Florida amphioxus (Cephalochordata) hosts larvae of the
+            tapeworm Acanthobothrium brevissime: natural history, anatomy and
+            taxonomic identification of the parasite
+  JOURNAL   Acta Zool 90 (1), 75-86 (2009)
+REFERENCE   2  (bases 1 to 726)
+  AUTHORS   Holland,N.D. and Wilson,N.G.
+  TITLE     Molecular identification of larvae of a tetraphyllidean tapeworm
+            (Platyhelminthes: Eucestoda) in a razor clam as an alternative
+            intermediate host in the life cycle of Acanthobothrium brevissime
+  JOURNAL   J. Parasitol. 95 (5), 1215-1217 (2009)
+   PUBMED   19366282
+REFERENCE   3  (bases 1 to 726)
+  AUTHORS   Wilson,N.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-SEP-2007) Marine Biology Research Division, Scripps
+            Institution of Oceanography, La Jolla, CA 92093-0202, USA
+FEATURES             Location/Qualifiers
+     source          1..726
+                     /organism="Acanthobothrium brevissime"
+                     /mol_type="genomic DNA"
+                     /host="stingray"
+                     /db_xref="taxon:489706"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: Florida, Tampa Bay"
+                     /note="PCR_primers=fwd_name: 300F, rev_name: ECD2"
+     rRNA            <1..>726
+                     /product="28S ribosomal RNA"
+                     /note="D2 region"
+ORIGIN      
+        1 tganggaaag ttgaaaagta ctctgaagag agagtaaaca gtacgtgaaa ccgcatgcag
+       61 gtaaacgggt ggcgtcaagc tgcaagctca gaggattcag ccggttagga tgttgtgtat
+      121 gcgcctggcg catctatcag tcggagtatg attggatagt ccactggcaa acggtgggcc
+      181 cggccgcaag gttgggatat gtgtaccggg tgggtgccgg agcatgctat ccgtctatgg
+      241 actgtctagc cggtgcactt tctctgtgct gacaccacga ccggtggtat tgccagtctg
+      301 ctgtgtccaa gtcgtattcg gtcggtcctt gtggccaact gggtgcgatc acaggcaaac
+      361 tcagtatacg gcgcagaggg gtttcggctt ctttgcgtgt tatcggctac tggttgtcaa
+      421 cgggctgcct agtgtttgtt gtaaccgaca ctcgggtggt ctggtggggc atggtggtaa
+      481 gaataactgt gcaaggcacc ggagttatcg gcctcaaatg cactctgcgc ccatgttaca
+      541 agtggtgtat ggcggcgccg ttgctgcctg ctcggtgttg ggtctgattg tcgtgtcgcc
+      601 tgcgcaaagt aggcccggca gtggctcggc tcgaggtggg tagtggatgg cgttgtctgt
+      661 gtggagtgtg gtgggcctaa tagtcagtgg tgtagtgtag acgagctacc cgacccgtct
+      721 tgaaca
+//
+
+LOCUS       HQ917930                1307 bp    DNA     linear   INV 02-AUG-2011
+DEFINITION  Acanthobothrium hypermekkolpos isolate CF34 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ917930
+VERSION     HQ917930.1
+KEYWORDS    .
+SOURCE      Acanthobothrium hypermekkolpos
+  ORGANISM  Acanthobothrium hypermekkolpos
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Four new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            Rhynchobatus laevis (Elasmobranchii: Rhynchobatidae) off Australia
+            with comments on the identities of Australian elasmobranch hosts
+  JOURNAL   Invertebr. Syst. (2011) In press
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JAN-2011) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium hypermekkolpos"
+                     /mol_type="genomic DNA"
+                     /isolate="CF34"
+                     /host="Rhynchobatus laevis NT-7"
+                     /db_xref="taxon:1069872"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 aggtattccc ctagtaacgg cgagtgaaga gggaaaagcc cagcaccgaa gcctgcggca
+       61 gttttgctgt taggcaatgt ggtgtttggg tcggctcgtg ggattgccac tccactcgaa
+      121 gtccagcatt gagtatggtc actggatttg gcccagagag ggtgaaaggc ccgtacgggt
+      181 ggaggttcag aaatgaaagg cagttcacca ggccggcctt agagtcgggt tgtttgagaa
+      241 tgcagcccta agtgggtggt aaactccatc caaggctaaa tacaggcacg agtccgatag
+      301 cgaacaagta ccgtgaggga aagttgaaaa gtactctgaa gagagagtaa acagtacgtg
+      361 aaaccgcatg caggtaaacg ggtggcgtca agctgcaagc ccagaggatt cagccggtta
+      421 ggatgttgtg tatgcgcctg gcgcatccat cagtcagagt atgattggat agtccactgg
+      481 taaacggtgg gcccggccgc aaggttggga tgtgtgtacc gggtgggtgc cggagcatgc
+      541 tatccgtcta gggactgtct agccggtgca ctttctctgt ggctgacacc acgaccggtg
+      601 gtattgccag tctgctgtgt ccaagtcgta ttcggtaggt ccttgtggcc actgggtgcg
+      661 atcacaggca aactcagtat acggcgtaga ggtgtttcgg cacttttgcg tgttatcggc
+      721 tactggttgt caacgggccg cctagtgttt gttgtaaccg gcactcgggt ggtctggtgg
+      781 gacatggtgg taagaataac tgtgcaaggc accggggtta tcggcctcaa atgcactccg
+      841 cgcccatgtt acaagtggtg tatggcggtg ctgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcattgtc tgtgcggggt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggca gttgcttcgg tggctgtcgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       HQ917929                1300 bp    DNA     linear   INV 02-AUG-2011
+DEFINITION  Acanthobothrium hypermekkolpos isolate CF33 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ917929
+VERSION     HQ917929.1
+KEYWORDS    .
+SOURCE      Acanthobothrium hypermekkolpos
+  ORGANISM  Acanthobothrium hypermekkolpos
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1300)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Four new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            Rhynchobatus laevis (Elasmobranchii: Rhynchobatidae) off Australia
+            with comments on the identities of Australian elasmobranch hosts
+  JOURNAL   Invertebr. Syst. (2011) In press
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 1300)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JAN-2011) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1300
+                     /organism="Acanthobothrium hypermekkolpos"
+                     /mol_type="genomic DNA"
+                     /isolate="CF33"
+                     /host="Rhynchobatus laevis NT-7"
+                     /db_xref="taxon:1069872"
+     rRNA            <1..>1300
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 aggtattccc ctagtaacgg cgagtgaaga gggaaaagcc cagcaccgaa gcctgcggca
+       61 gttttgctgt taggcaatgt ggtgtttggg tcggctcgtg ggattgccac tccactcgaa
+      121 gtccagcatt gagtatggtc actggatttg gcccagagag ggtgaaaggc ccgtacgggt
+      181 ggaggttcag aaatgaaagg cagttcacca ggccggcctt agagtcgggt tgtttgagaa
+      241 tgcagcccta agtgggtggt aaactccatc caaggctaaa tacaggcacg agtccgatag
+      301 cgaacaagta ccgtgaggga aagttgaaaa gtactctgaa gagagagtaa acagtacgtg
+      361 aaaccgcatg caggtaaacg ggtggcgtca agctgcaagc ccagaggatt cagccggtta
+      421 ggatgttgtg tatgcgcctg gcgcatccat cagtcagagt atgattggat agtccactgg
+      481 taaacggtgg gcccggccgc aaggttggga tgtgtgtacc gggtgggtgc cggagcatgc
+      541 tatccgtcta gggactgtct agccggtgca ctttctctgt ggctgacacc acgaccggtg
+      601 gtattgccag tctgctgtgt ccaagtcgta ttcggtaggt ccttgtggcc aactgggtgc
+      661 gatcacaggc aaactcagta tacggcgtag aggtgtttcg gcacttttgc gtgttatcgg
+      721 ctactggttg tcaacgggcc gcctagtgtt tgttgtaacc ggcactcggg tggtctggtg
+      781 ggacatggtg gtaagaataa ctgtgcaagg caccggggtt atcggcctca aatgcactcc
+      841 gcgcccatgt tacaagtggt gtatggcggt gctgttgcca tctgctcggt gttgggtctg
+      901 attgtcgtgt cgcctgcgca aagtgggccc ggcagtggct cgactcgaga tgggtggtgg
+      961 atggcattgt ctgtgcgggg tgtggtgggc ctaatagtca gtggtgtagt ggtagacgag
+     1021 ctacccgacc cgtcttgaaa cacggaccaa ggagttcaac atgtatgcga gtcaatgggc
+     1081 gttacgaaac ccaaaggcgc agtgaaagta aagctccgac ttgtctcggg gtgaggtgag
+     1141 atcctgctgt tactcgcatc agcctaatgc cagcatcagg ctaagagcag tgggcgcatc
+     1201 accggcccgt cccatgatgt ggtcattgga tgtctgcggc agttgcttcg gtggctgtcg
+     1261 tggtgccagt gcgtcatcgg ggcggtgcat gagcatacac
+//
+
+LOCUS       HQ917928                1267 bp    DNA     linear   INV 02-AUG-2011
+DEFINITION  Acanthobothrium jeanneae isolate CF32 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ917928
+VERSION     HQ917928.1
+KEYWORDS    .
+SOURCE      Acanthobothrium jeanneae
+  ORGANISM  Acanthobothrium jeanneae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1267)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Four new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            Rhynchobatus laevis (Elasmobranchii: Rhynchobatidae) off Australia
+            with comments on the identities of Australian elasmobranch hosts
+  JOURNAL   Invertebr. Syst. (2011) In press
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 1267)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JAN-2011) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1267
+                     /organism="Acanthobothrium jeanneae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF32"
+                     /host="Rhynchobatus laevis NT-7"
+                     /db_xref="taxon:1069873"
+     rRNA            <1..>1267
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 aagcccagca ccgaagcctg cggcagcttt gctgttaggc aatgtggtgt ttgggtcggc
+       61 tcgtgggatt gccactccac ccgaagtcca gcattgagta tggtcactgg atttggccca
+      121 gagagggtga aaggcccgta cgggtggagg ttcagaaatg taaggcagtt caccaggccg
+      181 gccttagagt cgggttgttt gagaatgcag cccaaagtgg gtggtaaact ccatccaagg
+      241 ctaaatacta gcacgagtcc gatagcgaac aagtaccgtg agggaaagtt gaaaagtact
+      301 ctgaagagag agtaaacagt acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg
+      361 caagcccaga ggattcagcc ggttaggatg ttgtgcatgc gcctggcgca tccatcagtc
+      421 ggagtatggt gtgatagtcc actggtaaac ggtgggcccg gtcgcaaggc cgggatgtgt
+      481 gtaccgggtg ggtgccggag cacgctatcc atctagggac tgtctagccg gtgcactttc
+      541 tctgtggctg acaccacgac cggtggtact gccagtctgc tgtgtccaag tcgtattcgg
+      601 cgggtcctcg tggccaactg ggtgcgatca caggcaatgt cagtatacgg cgttgagggg
+      661 tttcggcctc tcctcgtgtt atcggctact gcttgtcaac gggccgccta gtgtttgttg
+      721 taaccggcac ttgggtggtc tggtggggca tggtggtaag aataactgtg cagggcaccg
+      781 gggttggcgg cctcaaatgc actctgcgcc catgttacaa gtggtgtatg gtggcgctgt
+      841 tgctgcttgc tcggtgttgg gtctgattgt cgtgtcgcct gcgcaaagtg ggcccggcag
+      901 tggttcgact cgaggtgggt agcggatggc gttgtcagtg tggagtgtgg tgggcctcat
+      961 agtcagtggt gtggtggtag acgagctacc cgacccgtct tgaaacacgg accaaggagt
+     1021 ttaacatgtg tgcgagtcaa tgggccatac gaaacccaaa ggcgcagtga aagtaaagct
+     1081 ccgactagtc tcggggtgag gtgagatccc gctgttactc gcatcagcct aatgccagca
+     1141 tcaggctaag agcagtgggc gcatcaccgg cccgtcccat gatgtggtca ttggattgct
+     1201 gcggtcgtcg cctcggcggc gatcgtggtg ccagtgcgtc atcggggcgg agcatgagca
+     1261 tacagtt
+//
+
+LOCUS       HQ917927                1307 bp    DNA     linear   INV 02-AUG-2011
+DEFINITION  Acanthobothrium mattaylori isolate CF31 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ917927
+VERSION     HQ917927.1
+KEYWORDS    .
+SOURCE      Acanthobothrium mattaylori
+  ORGANISM  Acanthobothrium mattaylori
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Four new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            Rhynchobatus laevis (Elasmobranchii: Rhynchobatidae) off Australia
+            with comments on the identities of Australian elasmobranch hosts
+  JOURNAL   Invertebr. Syst. (2011) In press
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A. and Caira,J.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JAN-2011) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium mattaylori"
+                     /mol_type="genomic DNA"
+                     /isolate="CF31"
+                     /host="Rhynchobatus laevis NT-7"
+                     /db_xref="taxon:1069874"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc tagaggattc agccggctag
+      421 gatgttgtgt atgcgcctgg cgcatctatc agtcagagta tgattggata gtccactgga
+      481 agacggtggg cccggccgca aggttgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      541 atctgtctat ggactgtcta gccggtgcac tttctctatg gctgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc cttgtggcca actgggtgcg
+      661 atcacaggca aactcagtaa acggcgtgga ggtgtctcgg cacttttgcg tgttatcggc
+      721 tactggttgt caacgggccg cctagtgttt gttgtaaccg gcactcgggt ggtctggtgg
+      781 ggcatggtgg taagaatagc tgtgcagggc accggagtta tcggcctcaa atgcactccg
+      841 cacccatgtt acaagtggtg tatggcgttg ctgttgctat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gattcgagat gggtggtgga
+      961 tggtggcgtc agtgcggtgt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtga agctccgatt tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggtt gttgcctcgg tggcagccgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       HQ437683                1297 bp    DNA     linear   INV 27-MAR-2011
+DEFINITION  Acanthobothrium margieae isolate CF128 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ437683
+VERSION     HQ437683.1
+KEYWORDS    .
+SOURCE      Acanthobothrium margieae
+  ORGANISM  Acanthobothrium margieae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1297)
+  AUTHORS   Fyler,C.A.
+  TITLE     An Extremely Hyperapolytic Acanthobothrium Species (Cestoda:
+            Tetraphyllidea) from the Japanese Wobbegong, Orectolobus japonicus
+            (Elasmobranchii: Orectolobiformes) in Taiwan
+  JOURNAL   Comp. Parasitol. 78 (1), 4-14 (2011)
+REFERENCE   2  (bases 1 to 1297)
+  AUTHORS   Fyler,C.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-OCT-2010) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1297
+                     /organism="Acanthobothrium margieae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF128"
+                     /host="Orectolobus japonicus TW-19"
+                     /db_xref="taxon:999285"
+                     /tissue_type="proglottid"
+     rRNA            <1..>1297
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accaggattc ccctagtaac ggcgagtgaa gagggaaaag cccagcaccg aagcctgcgg
+       61 cagttttgct gttaggcaat gtggtgtttg ggtcggctcg tgggattgcc actccatccg
+      121 aagtccagca ttgagtatgg tcactggaat tggcccagag agggtgaaag gcccgtacgg
+      181 gtggaggttc agaaatgtaa ggcagttcac caggccggcc ttagagtcgg gttgtttggg
+      241 aatgcagccc aaagtgggtg gtaaactcca tccaaggcta aatactagca cgagtccgat
+      301 agcgaacaag taccgtgagg gaaagttgaa aagtactctg aaaagagagt aaacagtacg
+      361 tgaaaccgca tgcaggtaaa cgggtggcgt caagctgcag gcccagagga ttcaaccgat
+      421 taggatgttg tgtatgcgcc tggcgcatcc atcagtcaga ttatgatagg atagtccact
+      481 ggtaaacggt gggcccggcc gcaaggttgg gatatgtgta ccgggtggat gccggagcat
+      541 gctattcgtc taaggactgt ctagtcggtg cactttctct gtggttgaca ccacgaccgg
+      601 tggtattgcc agtctgctgt gttcaagtcg tattcggtag gcccttgtga ccaactgggt
+      661 gcgatcacag gcaaactcag tatacggcgt agggttgttt cggcattctt acgtgttatc
+      721 ggctactggt tgtcaacggg ttgcctagtg tttgttgtaa ccgacacttg ggtagtctgg
+      781 tgggacatgg tggtaagaat aactgtgcaa ggcaccggag ttagcggcct caaatgcact
+      841 ctgcacccat gttacaagtg gtgtatggtg gtgccattgc tatctgctcg gtgttgggtc
+      901 tgattgtcgt gtcgcctgca caaagtaggc ccggcagtgg ctcgattcga gatggatagt
+      961 ggatggtgcc atttgtatgg agtgtggtgg gcctaatagt cagtggtgta gtggtagacg
+     1021 agctacccga cccgtcttga aacacggacc aaggagttta acatgtatgc gagtcaatgg
+     1081 gccttacgaa acccaaaggc gcagtgaaag taaagcttcg acttgtctcg gagtgaggtg
+     1141 agatcttgct gtttctcgca tcagcctaat gccagcatca ggctaagagc agtgagcgca
+     1201 tcaccggccc gtcccatgat gtggtcattg gatgtctgcg gtcatcgcct cggtggtggc
+     1261 cgtggtgcca gtgcgtcatc ggggcggagc aagagca
+//
+
+LOCUS       HQ437682                1297 bp    DNA     linear   INV 27-MAR-2011
+DEFINITION  Acanthobothrium margieae isolate CF100 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   HQ437682
+VERSION     HQ437682.1
+KEYWORDS    .
+SOURCE      Acanthobothrium margieae
+  ORGANISM  Acanthobothrium margieae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1297)
+  AUTHORS   Fyler,C.A.
+  TITLE     An Extremely Hyperapolytic Acanthobothrium Species (Cestoda:
+            Tetraphyllidea) from the Japanese Wobbegong, Orectolobus japonicus
+            (Elasmobranchii: Orectolobiformes) in Taiwan
+  JOURNAL   Comp. Parasitol. 78 (1), 4-14 (2011)
+REFERENCE   2  (bases 1 to 1297)
+  AUTHORS   Fyler,C.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-OCT-2010) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 North Eagleville Road, Storrs, CT
+            06269, USA
+FEATURES             Location/Qualifiers
+     source          1..1297
+                     /organism="Acanthobothrium margieae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF100"
+                     /host="Orectolobus japonicus TW-19"
+                     /db_xref="taxon:999285"
+                     /dev_stage="adult"
+     rRNA            <1..>1297
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accaggattc ccctagtaac ggcgagtgaa gagggaaaag cccagcaccg aagcctgcgg
+       61 cagttttgct gttaggcaat gtggtgtttg ggtcggctcg tgggattgcc actccatccg
+      121 aagtccagca ttgagtatgg tcactggaat tggcccagag agggtgaaag gcccgtacgg
+      181 gtggaggttc agaaatgtaa ggcagttcac caggccggcc ttagagtcgg gttgtttggg
+      241 aatgcagccc anagtgggtg gtaaactcca tccaaggcta aatactagca cgagtccgat
+      301 agcgaacaag taccgtgagg gaaagttgaa aagtactctg aaaagagagt aaacagtacg
+      361 tgaaaccgca tgcaggtaaa cgggtggcgt caagctgcag gcccagagga ttcaaccgat
+      421 taggatgttg tgtatgcgcc tggcgcatcc atcagtcaga ttatgatagg atagtccact
+      481 ggtaaacggt gggcccggcc gcaaggttgg gatatgtgta ccgggtggat gccggagcat
+      541 gctattcgtc taaggactgt ctagtcggtg cactttctct gtggttgaca ccacgaccgg
+      601 tggtattgcc agtctgctgt gttcaagtcg tattcggtag gcccttgtga ccaactgggt
+      661 gcgatcacag gcaaactcag tatacggcgt agggttgttt cggcattctt acgtgttatc
+      721 ggctactggt tgtcaacggg ttgcctagtg tttgttgtaa ccgacacttg ggtagtctgg
+      781 tgggacatgg tggtaagaat aactgtgcaa ggcaccggag ttagcggcct caaatgcact
+      841 ctgcacccat gttacaagtg gtgtatggtg gtgccattgc tatctgctcg gtgttgggtc
+      901 tgattgtcgt gtcgcctgca caaagtaggc ccggcagtgg ctcgattcga gatggatagt
+      961 ggatggtgcc atttgtatgg agtgtggtgg gcctaatagt cagtggtgta gtggtagacg
+     1021 agctacccga cccgtcttga aacacggacc aaggagttta acatgtatgc gagtcaatgg
+     1081 gccttacgaa acccaaaggc gcagtgaaag taaagcttcg acttgtctcg gagtgaggtg
+     1141 agatcttgct gtttctcgca tcagcctaat gccagcatca ggctaagagc agtgagcgca
+     1201 tcaccggccc gtcccatgat gtggtcattg gatgtctgcg gtcatcgcct cggtggtggc
+     1261 cgtggtgcca gtgcgtcatc ggggcggagc aagagca
+//
+
+LOCUS       FJ357445                 714 bp    DNA     linear   INV 02-DEC-2009
+DEFINITION  Acanthobothrium brevissime 28S ribosomal RNA gene, partial.
+ACCESSION   FJ357445
+VERSION     FJ357445.1
+KEYWORDS    .
+SOURCE      Acanthobothrium brevissime
+  ORGANISM  Acanthobothrium brevissime
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 714)
+  AUTHORS   Holland,N.D. and Wilson,N.G.
+  TITLE     Molecular identification of larvae of a tetraphyllidean tapeworm
+            (Platyhelminthes: Eucestoda) in a razor clam as an alternative
+            intermediate host in the life cycle of Acanthobothrium brevissime
+  JOURNAL   J. Parasitol. 95 (5), 1215-1217 (2009)
+   PUBMED   19366282
+REFERENCE   2  (bases 1 to 714)
+  AUTHORS   Wilson,N.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-OCT-2008) Marine Biology Research Division, Scripps
+            Insitution of Oceanography, University of California San Diego,
+            9500 Gilman Drive, La Jolla, CA 92093, USA
+FEATURES             Location/Qualifiers
+     source          1..714
+                     /organism="Acanthobothrium brevissime"
+                     /mol_type="genomic DNA"
+                     /host="Ensis minor Dall, 1900"
+                     /db_xref="taxon:489706"
+                     /dev_stage="larva"
+                     /geo_loc_name="USA: Florida, Tampa"
+                     /note="PCR_primers=fwd_name: 28s_300F, rev_name: 28s_ECD2"
+     rRNA            <1..>714
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 aagttgaaaa gtactctgaa gagagagtaa acagtacgtg aaaccgcatg caggtaaacg
+       61 ggtggcgtca agctgcaagc tcagaggatt cagccggtta ggatgttgtg tatgcgcctg
+      121 gcgcatctat cagtcggagt atgattggat agtccactgg caaacggtgg gcccggccgc
+      181 aaggttggga tatgtgtacc gggtgggtgc cggagcatgc tatccgtcta tggactgtct
+      241 agccggtgca ctttctctgt gctgacacca cgaccggtgg tattgccagt ctgctgtgtc
+      301 caagtcgtat tcggtcggtc cttgtggcca actgggtgcg atcacaggca aactcagtat
+      361 acggcgcaga ggggtttcgg cttctttgcg tgttatcggc tactggttgt caacgggctg
+      421 cctagtgttt gttgtaaccg acactcgggt ggtctggtgg ggcatggtgg taagaataac
+      481 tgtgcaaggc accggagtta tcggcctcaa atgcactctg cgcccatgtt acaagtggtg
+      541 tatggcggcg ccgttgctgc ctgctcggtg ttgggtctga ttgtcgtgtc gcctgcgcaa
+      601 agtaggcccg gcagtggctc ggctcgaggt gggtagtgga tggcgttgtc tgtgtggagt
+      661 gtggtgggcc taatagtcag tggtgtagtg gtagacgagc tacccgaccc gtct
+//
+
+LOCUS       FJ843605                1305 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium masnihae isolate CF-143 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843605
+VERSION     FJ843605.1
+KEYWORDS    .
+SOURCE      Acanthobothrium masnihae
+  ORGANISM  Acanthobothrium masnihae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1305)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1305)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1305
+                     /organism="Acanthobothrium masnihae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-143"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692371"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1305
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagcg ggaaaagccc agcaccgaag cctgcggcag
+       61 tattgctgtt aggcaatgtg gtgtttgggt cggcttgcgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggccttc gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 ggtgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 atacggtggg cctggccgca aggtcgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 aattgccagt ctgctgtgtc caagtcgtgc tcggtaggtc ttcggatcaa ctgggtgcga
+      661 tcacaggcaa actcagtata cggcgtagtg cggcttcggc agctctgcgt gttatcggct
+      721 actggttgtc aacgggttgc ctagtgtttg ttgtaaccga cacttgggtg gcctggtggg
+      781 acatggtggt aagaataact gtgcaaggca ccgggtttgt cggcctcaaa tgcgccctgc
+      841 acctatgtta caagtggtgt ttggctgtgc tgttgctgtc tgctcggcgt tgggtctgat
+      901 tgccgtgtcg tctgcgcaaa gtaggcccgg tagtggttcg atccgagatg ggcagtggat
+      961 ggcattgcca gtgtggggcg tggtgggcct aatagtcagt ggtgtagtgg tagacgagct
+     1021 acccgacccg tcttgaaaca cggaccaagg agtttaacat gtatgcgagt caatgggcgt
+     1081 tacgaaaccc aaaggcgcag tgaaagtaaa gctccgactc gtgcggagtg aggtgagatc
+     1141 ctgctgttac tcgcatcagc ctaatgccag catcaggcta agagcagtgg gcgcatcacc
+     1201 ggcccgtccc atgatgtggt tgttggatgt ctgcagttgt tgcttcggtg gcggctgtgg
+     1261 tgccaatgcg tcatcggggc ggtgcatgag catacacgtt gagac
+//
+
+LOCUS       FJ843604                1305 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium masnihae isolate CF-138 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843604
+VERSION     FJ843604.1
+KEYWORDS    .
+SOURCE      Acanthobothrium masnihae
+  ORGANISM  Acanthobothrium masnihae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1305)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1305)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1305
+                     /organism="Acanthobothrium masnihae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-138"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692371"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1305
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagcg ggaaaagccc agcaccgaag cctgcggcag
+       61 tattgctgtt aggcaatgtg gtgtttgggt cggcttgcgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggccttc gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 ggtgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 atacggtggg cctggccgca aggtcgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 aattgccagt ctgctgtgtc caagtcgtgc tcggtaggtc ttcggatcaa ctgggtgcga
+      661 tcacaggcaa actcagtata cggcgtagtg cggcttcggc agctctgcgt gttatcggct
+      721 actggttgtc aacgggttgc ctagtgtttg ttgtaaccga cacttgggtg gcctggtggg
+      781 acatggtggt aagaataact gtgcaaggca ccgggtttgt cggcctcaaa tgcgccctgc
+      841 acctatgtta caagtggtgt ttggctgtgc tgttgctgtc tgctcggcgt tgggtctgat
+      901 tgccgtgtcg tctgcgcaaa gtaggcccgg tagtggttcg atccgagatg ggcagtggat
+      961 ggcattgcca gtgtggggcg tggtgggcct aatagtcagt ggtgtagtgg tagacgagct
+     1021 acccgacccg tcttgaaaca cggaccaagg agtttaacat gtatgcgagt caatgggcgt
+     1081 tacgaaaccc aaaggcgcag tgaaagtaaa gctccgactc gtgcggagtg aggtgagatc
+     1141 ctgctgttac tcgcatcagc ctaatgccag catcaggcta agagcagtgg gcgcatcacc
+     1201 ggcccgtccc atgatgtggt tgttggatgt ctgcagttgt tgcttcggtg gcggctgtgg
+     1261 tgccaatgcg tcatcggggc ggtgcatgag catacacgtt gagac
+//
+
+LOCUS       FJ843603                1229 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium zimmeri isolate CF-122 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843603
+VERSION     FJ843603.1
+KEYWORDS    .
+SOURCE      Acanthobothrium zimmeri
+  ORGANISM  Acanthobothrium zimmeri
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1229)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1229)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1229
+                     /organism="Acanthobothrium zimmeri"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-122"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692376"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1229
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 gctaggcaat gtagtgtttg ggccggcttg cgggatcgcc actccactca aagtccagca
+       61 ttgagtatgg tcactggatt tggcccagag agggtgaaag gcccgtacgg gtggagttta
+      121 tggcggttca ctrggccggc cttcgagtcg ggttgtttga gaatgcagcc caaagtgggt
+      181 ggtaaactcc atccaaggct aaataccagc gcgagtccga tagcgaacaa gtaccgtgag
+      241 ggaaagttga aaagtactct gaagagagag taaacagtac gtgaaaccgc atgcaggtaa
+      301 acgggtggcg tcaagctgcg agcccagagg attcagccgg ttaggatgtt gtgtatgcgc
+      361 ctggcgcatc catcagccag agtatgattt gttagtccgc cagtagacgg tgggccctgc
+      421 cgcaaggtta gggtgtgcgt accgggtgtg tgccggagca tgctaacggt ctatgggctg
+      481 tctagccggt gcactttctc tgtggctgac accacgaccg gtggagttgc cagtctgcta
+      541 tgtccaagtc gtactctgta ggtctttcga tcaacggggt gtgatgacag gcaaattcag
+      601 tatacggcgt gggttgtttc ggcaactctg cgtgttatcg gctactggtt gtcaacgggc
+      661 tgcctagcgt ttgttgcgac cgacgcatgg gtggtccggt gggacatggt ggtaagaata
+      721 actgtgcaat gcaccgtgct tggcggcctc aaatgcgtcc cgcatccacg ttgcaagtgg
+      781 tatatggcga tgccgttggt gtctgctcgt tgctgagtct gattgccgtg tcgtccacga
+      841 aaagtgggcc cggtagtggc tcggtgcgag atgggcgttt ggcggtgttg ccagtgcggg
+      901 gcgtggtggg cctcatagtc tgtggtgttg tggtagacga gctacccgac ccgtcttgaa
+      961 acacggacca aggagttcaa catgtatgcg agtcaatggg cgttacgaaa cccaaaggcg
+     1021 cagtgaaagt aaagccttga cttgtctcga ggcgaggtga gatcccgtcg ttwctcgcat
+     1081 cagcctaatg ccagcatcag gctaagagcg gcgggcgcat caccggcccg tcccatgatg
+     1141 tggtcattgg atgtctgcag ttgttgcttc ggtgacagct gtggtgccag tgcgtcatcg
+     1201 gggcggagca tgagcataca cgttgagac
+//
+
+LOCUS       FJ843602                1296 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium zimmeri isolate CF-121 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843602
+VERSION     FJ843602.1
+KEYWORDS    .
+SOURCE      Acanthobothrium zimmeri
+  ORGANISM  Acanthobothrium zimmeri
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1296)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1296)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1296
+                     /organism="Acanthobothrium zimmeri"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-121"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692376"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1296
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattccct tagtaacggc gagtgaagag ggagaagccc agcactgaag cctgtggcaa
+       61 ttttgctgct aggcaatgta gtgtttgggc cggcttgcgg gatcgccact ccactcaaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gagtttatgg cggttcactr ggccggcctt cgagtcgggt tgtttgagaa tgcagcccaa
+      241 agtgggtggt aaactccatc caaggctaaa taccagcgcg agtccgatag cgaacaagta
+      301 ccgtgaggga aagttgaaaa gtactctgaa gagagagtaa acagtacgtg aaaccgcatg
+      361 caggtaaacg ggtggcgtca agctgcgagc ccagaggatt cagccggtta ggatgttgtg
+      421 tatgcgcctg gcgcatccat cagccagagt atgatttgtt agtccgccag tagacggtgg
+      481 gccctgccgc aaggttaggg tgtgcgtacc gggtgtgtgc cggagcatgc taacggtcta
+      541 tgggctgtct agccggtgca ctttctctgt ggctgacacc acgaccggtg gagttgccag
+      601 tctgctatgt ccaagtcgta ctctgtaggt ctttcgatca acggggtgtg atgacaggca
+      661 aattcagtat acggcgtggg ttgtttcggc aactctgcgt gttatcggct actggttgtc
+      721 aacgggctgc ctagcgtttg ttgcgaccga cgcatgggtg gtccggtggg acatggtggt
+      781 aagaataact gtgcaatgca ccgtgcttgg cggcctcaaa tgcgtcccgc atccacgttg
+      841 caagtggtat atggcgatgc cgttggtgtc tgctcgttgc tgagtctgat tgccgtgtcg
+      901 tccacgaaaa gtgggcccgg tagtggctcg gtgcgagatg ggcgtttggc ggtgttgcca
+      961 gtgcggggcg tggtgggcct catagtctgt ggtgttgtgg tagacgagct acccgacccg
+     1021 tcttgaaaca cggaccaagg agttcaacat gtatgcgagt caatgggcgt tacgaaaccc
+     1081 aaaggcgcag tgaaagtaaa gccttgactt gtctcgaggc gaggtgagat cccgtcgttw
+     1141 ctcgcatcag cctaatgcca gcatcaggct aagagcggcg ggcgcatcac cggcccgtcc
+     1201 catgatgtgg tcattggatg tctgcagttg ttgcttcggt gacagctgtg gtgccagtgc
+     1261 gtcatcgggg cggagcatga gcatacacgt tgagac
+//
+
+LOCUS       FJ843601                1306 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium popi isolate CF-120 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ843601
+VERSION     FJ843601.1
+KEYWORDS    .
+SOURCE      Acanthobothrium popi
+  ORGANISM  Acanthobothrium popi
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1306)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1306)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1306
+                     /organism="Acanthobothrium popi"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-120"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692373"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1306
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattccct tagtaacggc gagtgaagag ggagaagccc agcactgaag cctgcggcag
+       61 ttttgctgtt aggcaatgta gtgtttgggt cggtttgcgg gatcgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtccgggtg
+      181 gaggatcaga aatgtaaggc gattcactag gccggccgta gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcgcga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcgagcc tggaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatcaatc agccagagta tgattgggta gtccacctgt
+      481 agagggtggg cccggccgca aggtttgggt atgcgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctgt gggctgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 aattgccagt ctgctgtgtc caagttgtat cctgtaggtc atctggccaa cggggtatga
+      661 tgacaggcaa attcagtata cggcgtaggg gtgtttcggc aactctgcgt gttatcggct
+      721 actggttgtc aacgggtcgc ctagcgtttg ttgtaaccgg cgcttgggtg gcccggtggg
+      781 gcatggtggt aagaaaaact gtgcaaggca ccgggtttgg cggcctcaaa tgcgtcccgc
+      841 acccacgtta caagtggtgc acggcagtgc cgttggtgtc tgctcggtgt tgagtctgat
+      901 tgccgtgtcg tccacgaaaa gtgggcccgg tagtggctcg actcgagatg ggcagttgac
+      961 ggtgttgtta gtgtggggcg ccgtgggcct gatagtctgt ggtgttgtgg tagacgagct
+     1021 acccgacccg tcttgaaaca cggaccaagg agtttaacat gtgtgcgagt caatgggctt
+     1081 tacgaaaccc aaaggcgcag tgaaagtgaa gctccgactt gtctcggggc gaggtgagat
+     1141 cccgccgtta ctcgcatcag cctaatgcca gcatcaggca aagagcggcg ggcgcatcac
+     1201 cggcccgtcc catgatgtgg tcattggata tctgcggttg ttgcttcggt ggcggccgtg
+     1261 gagccagtgc atcatcgggg cggagcatga gcatacacgt tgagac
+//
+
+LOCUS       FJ843600                1306 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium popi isolate CF-111 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ843600
+VERSION     FJ843600.1
+KEYWORDS    .
+SOURCE      Acanthobothrium popi
+  ORGANISM  Acanthobothrium popi
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1306)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1306)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1306
+                     /organism="Acanthobothrium popi"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-111"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692373"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1306
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattccct tagtaacggc gagtgaagag ggagaagccc agcactgaag cctgcggcag
+       61 ttttgctgtt aggcaatgta gtgtttgggt cggtttgcgg gatcgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtccgggtg
+      181 gaggatcaga aatgtaaggc gattcactag gccggccgta gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcgcga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcgagcc tggaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatcaatc agccagagta tgattgggta gtccacctgt
+      481 agagggtggg cccggccgca aggtttgggt atgcgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctgt gggctgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 aattgccagt ctgctgtgtc caagttgtat cctgtaggtc atctggccaa cggggtatga
+      661 tgacaggcaa attcagtata cggcgtaggg gtgtttcggc aactctgcgt gttatcggct
+      721 actggttgtc aacgggtcgc ctagcgtttg ttgtaaccgg cgcttgggtg gcccggtggg
+      781 gcatggtggt aagaaaaact gtgcaaggca ccgggtttgg cggcctcaaa tgcgtcccgc
+      841 acccacgtta caagtggtgc acggcagtgc cgttggtgtc tgctcggtgt tgagtctgat
+      901 tgccgtgtcg tccacgaaaa gtgggcccgg tagtggctcg actcgagatg ggcagttgac
+      961 ggtgttgtta gtgtggggcg ccgtgggcct gatagtctgt ggtgttgtgg tagacgagct
+     1021 acccgacccg tcttgaaaca cggaccaagg agtttaacat gtgtgcgagt caatgggctt
+     1081 tacgaaaccc aaaggcgcag tgaaagtgaa gctccgactt gtctcggggc gaggtgagat
+     1141 cccgccgtta ctcgcatcag cctaatgcca gcatcaggca aagagcggcg ggcgcatcac
+     1201 cggcccgtcc catgatgtgg tcattggata tctgcggttg ttgcttcggt ggcggccgtg
+     1261 gagccagtgc atcatcgggg cggagcatga gcatacacgt tgagac
+//
+
+LOCUS       FJ843599                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium romanowi isolate CF-123 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843599
+VERSION     FJ843599.1
+KEYWORDS    .
+SOURCE      Acanthobothrium romanowi
+  ORGANISM  Acanthobothrium romanowi
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium romanowi"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-123"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692375"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagatta tgattgggta gtccactggt
+      481 aaacggtggg cccggccgca aggctgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctgt ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc ctcgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtaga ggtgtttcgg catttttgcg tgttatcggc
+      721 tactggttgt caacgggttg cctagtgttt gttgtaaccg gcacttgggt agcctggtgg
+      781 ggcatggtgg taagaataac tgtgcaaggc actggagtta tcggcctcaa atgcaccctg
+      841 cacccatgtt acaagtggtg tatggcggtg ccgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcattgtc tgtgtggggt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt aggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggtt gttgcttcgg cggcggccgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       FJ843598                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium romanowi isolate CF-116 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843598
+VERSION     FJ843598.1
+KEYWORDS    .
+SOURCE      Acanthobothrium romanowi
+  ORGANISM  Acanthobothrium romanowi
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium romanowi"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-116"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692375"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagatta tgattgggta gtccactggt
+      481 aaacggtggg cccggccgca aggctgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctgt ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc ctcgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtaga ggtgtttcgg catttttgcg tgttatcggc
+      721 tactggttgt caacgggttg cctagtgttt gttgtaaccg gcacttgggt agcctggtgg
+      781 ggcatggtgg taagaataac tgtgcaaggc actggagtta tcggcctcaa atgcaccctg
+      841 cacccatgtt acaagtggtg tatggcggtg ccgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcattgtc tgtgtggggt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt aggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggtt gttgcttcgg cggcggccgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       FJ843597                1304 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium rodmani isolate CF-124 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843597
+VERSION     FJ843597.1
+KEYWORDS    .
+SOURCE      Acanthobothrium rodmani
+  ORGANISM  Acanthobothrium rodmani
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1304)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1304)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1304
+                     /organism="Acanthobothrium rodmani"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-124"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692374"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1304
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat actagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 ggtgttgtgt atgcgcctgg cgcatctatc agtcagagta gttgggtagt ccactggtaa
+      481 acggtgggcc cggccgcaag gttgggatgt gtgtaccggg tggatgccgg agcacgctac
+      541 ctatctatgg actgtctagc cggtgcactt tctctgtggc tgacaccacg accggtggca
+      601 ttgccagtct gctgtgtcca agtcgtattc ggtaggtcct cgtggccaac tgggtgcgat
+      661 cacaggcaaa ctcagtatac ggcgtaaggg tgcttcggta tctttgcgtg ttatcggcta
+      721 ctggttgtca acgggttgcc tagtgcttgt tgtaaccggc acttgggtga tctggtggga
+      781 catggtggta agaataactg tgcaaggcac tggagttatc ggcctcaaat gcatcccatg
+      841 cccatgttac aagtggtaat ggcggtgccg ttgctgtctg ctcggtgttg ggtctgattg
+      901 tcgtgtcgcc tgcgcaaagt gggcccggca gtggctcggc tcgagatggg cagtggatgg
+      961 tgtcgtttgt atgggatgtg gtgggccaaa tagtcagtgg tgtagtggta gacgagctac
+     1021 ccgacccgtc ttgaaacacg gaccaaggag tttaacatgt atgcgagtca atgggcgtta
+     1081 cgaaacccaa aggcgcagtg aaagtaaagc tccgacttgt ctcggggtga ggtgagatcc
+     1141 tgtcgttact cgcatcagcc taatgccagc atcaggctaa gagcggcggg cgcatcaccg
+     1201 gcccgtccca tgatgtggtc attggatttc tgcggtcgtt gcttcggtgg cggtcgtggt
+     1261 gccagtgcgt catcggggcg gagcatgagc atacacgttg agac
+//
+
+LOCUS       FJ843596                1304 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium rodmani isolate CF-87 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843596
+VERSION     FJ843596.1
+KEYWORDS    .
+SOURCE      Acanthobothrium rodmani
+  ORGANISM  Acanthobothrium rodmani
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1304)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1304)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1304
+                     /organism="Acanthobothrium rodmani"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-87"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692374"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1304
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagcccaaa gtgggtggta aactccatcc aaggctaaat actagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 ggtgttgtgt atgcgcctgg cgcatctatc agtcagagta gttgggtagt ccactggtaa
+      481 acggtgggcc cggccgcaag gttgggatgt gtgtaccggg tggatgccgg agcacgctac
+      541 ctatctatgg actgtctagc cggtgcactt tctctgtggc tgacaccacg accggtggca
+      601 ttgccagtct gctgtgtcca agtcgtattc ggtaggtcct cgtggccaac tgggtgcgat
+      661 cacaggcaaa ctcagtatac ggcgtaaggg tgcttcggta tctttgcgtg ttatcggcta
+      721 ctggttgtca acgggttgcc tagtgcttgt tgtaaccggc acttgggtga tctggtggga
+      781 catggtggta agaataactg tgcaaggcac tggagttatc ggcctcaaat gcatcccatg
+      841 cccatgttac aagtggtaat ggcggtgccg ttgctgtctg ctcggtgttg ggtctgattg
+      901 tcgtgtcgcc tgcgcaaagt gggcccggca gtggctcggc tcgagatggg cagtggatgg
+      961 tgtcgtttgt atgggatgtg gtgggccaaa tagtcagtgg tgtagtggta gacgagctac
+     1021 ccgacccgtc ttgaaacacg gaccaaggag tttaacatgt atgcgagtca atgggcgtta
+     1081 cgaaacccaa aggcgcagtg aaagtaaagc tccgacttgt ctcggggtga ggtgagatcc
+     1141 tgtcgttact cgcatcagcc taatgccagc atcaggctaa gagcggcggg cgcatcaccg
+     1201 gcccgtccca tgatgtggtc attggatttc tgcggtcgtt gcttcggtgg cggtcgtggt
+     1261 gccagtgcgt catcggggcg gagcatgagc atacacgttg agac
+//
+
+LOCUS       FJ843595                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium oceanharvestae isolate CF-126 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   FJ843595
+VERSION     FJ843595.1
+KEYWORDS    .
+SOURCE      Acanthobothrium oceanharvestae
+  ORGANISM  Acanthobothrium oceanharvestae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium oceanharvestae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-126"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692372"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgaaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggctag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 aaacggtggg cccggccgca aggttgggat gtgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gttgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc cttgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtgga ggtgtttcgg cacttttgcg tgttatcggc
+      721 tactggttgt caacgggccg cctagtgttt gttgtaaccg gcactcgggt ggtctggtgg
+      781 gacatggtgg taagaataac tgtgcaaggc accggagtta tcggcctcaa atgcactccg
+      841 cgcccatgtt acaagtggtg tatggcggtg ctgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcatagtc tgtgcggggt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggca gttgcttcgg tggttgtcgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       FJ843594                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium oceanharvestae isolate CF-93 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   FJ843594
+VERSION     FJ843594.1
+KEYWORDS    .
+SOURCE      Acanthobothrium oceanharvestae
+  ORGANISM  Acanthobothrium oceanharvestae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium oceanharvestae"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-93"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692372"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgaaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggctag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 aaacggtggg cccggccgca aggttgggat gtgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gttgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc cttgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtgga ggtgtttcgg cacttttgcg tgttatcggc
+      721 tactggttgt caacgggccg cctagtgttt gttgtaaccg gcactcgggt ggtctggtgg
+      781 gacatggtgg taagaataac tgtgcaaggc accggagtta tcggcctcaa atgcactccg
+      841 cgcccatgtt acaagtggtg tatggcggtg ctgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcatagtc tgtgcggggt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggca gttgcttcgg tggttgtcgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       FJ843593                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium sp. JNC-2009 isolate CF-134 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843593
+VERSION     FJ843593.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. JNC-2009
+  ORGANISM  Acanthobothrium sp. JNC-2009
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium sp. JNC-2009"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-134"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692382"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgaaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 aaacggtggg cccggccgca aggttgggat gtgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc cttgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtaga ggtgtttcgg cacttttgcg tgttatcggc
+      721 tactggttgt cagcgggccg cctagtgttt gttgtaaccg gcacttgggt ggtctggtgg
+      781 ggcatggtgg taagaataac tgtgcaaggc accggagtta tcggcctcaa atgcactctg
+      841 cgcccatgtt acaagtggtg tatggcggtg ctgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcatcgtc tgtgcggggt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggca gttgcttcgg tggttgtcgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       FJ843592                1307 bp    DNA     linear   INV 21-NOV-2009
+DEFINITION  Acanthobothrium sp. JNC-2009 isolate CF-53 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   FJ843592
+VERSION     FJ843592.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. JNC-2009
+  ORGANISM  Acanthobothrium sp. JNC-2009
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Five new species of Acanthobothrium (Cestoda: Tetraphyllidea) from
+            an unusual species of Himantura (Rajiformes: Dasyatidae) from
+            northern Australia
+  JOURNAL   Folia Parasitol. 56 (2), 107-128 (2009)
+   PUBMED   19606787
+REFERENCE   2  (bases 1 to 1307)
+  AUTHORS   Fyler,C.A., Caira,J.N. and Jensen,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2009) Ecology and Evolutionary Biology,
+            University of Connecticut, 75 N. Eagleville Rd., Storrs, CT
+            06269-3043, USA
+FEATURES             Location/Qualifiers
+     source          1..1307
+                     /organism="Acanthobothrium sp. JNC-2009"
+                     /mol_type="genomic DNA"
+                     /isolate="CF-53"
+                     /host="Himantura sp. (NT-96)"
+                     /db_xref="taxon:692382"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+                     /collected_by="J.N. Caira, K. Jensen"
+     rRNA            <1..>1307
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aggattcccc tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag
+       61 ttttgctgtt aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccactcgaag
+      121 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      181 gaggttcaga aatgaaaggc agttcaccag gccggcctta gagtcgggtt gtttgagaat
+      241 gcagccctaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      301 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      361 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagcc cagaggattc agccggttag
+      421 gatgttgtgt atgcgcctgg cgcatccatc agtcagagta tgattggata gtccactgga
+      481 aaacggtggg cccggccgca aggttgggat gtgtgtaccg ggtgggtgcc ggagcatgct
+      541 atccgtctat ggactgtcta gccggtgcac tttctctgtg gctgacacca cgaccggtgg
+      601 tattgccagt ctgctgtgtc caagtcgtat tcggtaggtc cttgtggcca actgggtgcg
+      661 atcacaggca aactcagtat acggcgtaga ggtgtttcgg cacttttgcg tgttatcggc
+      721 tactggttgt cagcgggccg cctagtgttt gttgtaaccg gcacttgggt ggtctggtgg
+      781 ggcatggtgg taagaataac tgtgcaaggc accggagtta tcggcctcaa atgcactctg
+      841 cgcccatgtt acaagtggtg tatggcggtg ctgttgccat ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtggtgga
+      961 tggcatcgtc tgtgcggggt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca gtgaaagtaa agctccgact tgtctcgggg tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat gtctgcggca gttgcttcgg tggttgtcgt
+     1261 ggtgccagtg cgtcatcggg gcggtgcatg agcatacacg ttgagac
+//
+
+LOCUS       MH924015                 677 bp    DNA     linear   INV 26-MAR-2019
+DEFINITION  Acanthobothrium sp. JB-2019 isolate 28FCC 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MH924015
+VERSION     MH924015.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. JB-2019
+  ORGANISM  Acanthobothrium sp. JB-2019
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 677)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Revealing trophic transmission pathways of marine tapeworms
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30877439
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 677)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2018) Zoology Department, Otago University, P.O.
+            Box 56, Dunedin, Otago 9054, New Zealand
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Geneious v. v.8
+            Coverage              :: incomplete
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..677
+                     /organism="Acanthobothrium sp. JB-2019"
+                     /mol_type="genomic DNA"
+                     /isolate="28FCC"
+                     /host="Trachurus novaezelandiae"
+                     /db_xref="taxon:2559247"
+                     /dev_stage="larva"
+                     /geo_loc_name="New Zealand:Otago"
+     rRNA            <1..>677
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accgcatgca ggtaaacggg tggcgtcaag ctgcaagctc agaggattca gccggctagg
+       61 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattagatag tccactggta
+      121 aacggtgggc ccgaccgcaa ggttgggata tgtgtaccgg gtgggtgccg gagcatgcta
+      181 tctgtctagg gactgtctag ccggtgcact ttctctgtgg ctgacaccac gaccggtggt
+      241 attgccagtc tgctgtgtcc aagtcgtatc cggtaggtcc ttgtggccaa ctgggtgcga
+      301 tcacagacaa actcagtata cggcgtagag gggtttcggc ttctttgcgt gttatcggct
+      361 actggttgtc aacgggctgc ctagtgtttg ttgtaatcgg cacttgggta gtctggtggg
+      421 gcatggtggt aagaataact gtgcaaggca ccggatttat cggcctcaaa tgcactccgc
+      481 gcccatgtta caagtggtgc tatggtggtg ccgtcgctgc ctgctcggtg ttgggtctga
+      541 ttgtcgtgtc gcctgcgaaa agtgggcccg gctttggctc gactcgagat gggtagtgta
+      601 tggtgtcgtc agtgcggagt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc
+      661 tacccgaccc gtcttga
+//
+
+LOCUS       MH924014                 677 bp    DNA     linear   INV 26-MAR-2019
+DEFINITION  Acanthobothrium sp. JB-2019 isolate 23HCB 28S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MH924014
+VERSION     MH924014.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. JB-2019
+  ORGANISM  Acanthobothrium sp. JB-2019
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 677)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Revealing trophic transmission pathways of marine tapeworms
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30877439
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 677)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2018) Zoology Department, Otago University, P.O.
+            Box 56, Dunedin, Otago 9054, New Zealand
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Geneious v. v.8
+            Coverage              :: incomplete
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..677
+                     /organism="Acanthobothrium sp. JB-2019"
+                     /mol_type="genomic DNA"
+                     /isolate="23HCB"
+                     /host="Nectocarcinus antarcticus"
+                     /db_xref="taxon:2559247"
+                     /dev_stage="larva"
+                     /geo_loc_name="New Zealand:Otago"
+     rRNA            <1..>677
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accgcatgca ggtaaacggg tggcgtcaag ctgcaagctc agaggattca gccggctagg
+       61 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattagatag tccactggta
+      121 aacggtgggc ccgaccgcaa ggttgggata tgtgtaccgg gtgggtgccg gagcatgcta
+      181 tctgtctagg gactgtctag ccggtgcact ttctctgtgg ctgacaccac gaccggtggt
+      241 attgccagtc tgctgtgtcc aagtcgtatc cggtaggtcc ttgtggccaa ctgggtgcga
+      301 tcacagacaa actcagtata cggcgtagag gggtttcggc ttctttgcgt gttatcggct
+      361 actggttgtc aacgggctgc ctagtgtttg ttgtaatcgg cacttgggta gtctggtggg
+      421 gcatggtggt aagaataact gtgcaaggca ccggatttat cggcctcaaa tgcactccgc
+      481 gcccatgtta caagtggtgc tatggtggtg ccgtcgctgc ctgctcggtg ttgggtctga
+      541 ttgtcgtgtc gcctgcgaaa agtgggcccg gctttggctc gactcgagat gggtagtgta
+      601 tggtgtcgtc agtgcggagt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc
+      661 tacccgaccc gtcttga
+//
+
+LOCUS       MH924013                 675 bp    DNA     linear   INV 26-MAR-2019
+DEFINITION  Acanthobothrium wedli isolate 13CH 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH924013
+VERSION     MH924013.1
+KEYWORDS    .
+SOURCE      Acanthobothrium wedli
+  ORGANISM  Acanthobothrium wedli
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Revealing trophic transmission pathways of marine tapeworms
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30877439
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2018) Zoology Department, Otago University, P.O.
+            Box 56, Dunedin, Otago 9054, New Zealand
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Geneious v. v.8
+            Coverage              :: incomplete
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..675
+                     /organism="Acanthobothrium wedli"
+                     /mol_type="genomic DNA"
+                     /isolate="13CH"
+                     /isolation_source="spiral intestine"
+                     /host="Zearaja nasuta"
+                     /db_xref="taxon:2336765"
+                     /dev_stage="adult"
+                     /geo_loc_name="New Zealand:Otago"
+     rRNA            <1..>675
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accgcatgca ggtaaacggg tggcgtcaag ctgcaagcat ggaggattca gccggctagg
+       61 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattggatag tccactggta
+      121 aacggtgggc ccaaccgcaa ggttgggatg tgtgtaccgg gtgtgtgccg gagcgcgcta
+      181 tccgtctatg gactgtctag ccggtgcact ttctctgtgc tgacaccacg accggtggaa
+      241 ttgccagtct gctgtgtcca agtcgtactc ggtcggtcct tgtggccaac tgggtgcgat
+      301 cacaggcaaa ctcagtatac ggcgtagagg ggcttcggct cttttgcgtg ttatcggcta
+      361 ctggttgtca acgggctgcc tagtgtttgt tgtaaccggc acttgggcgg cctggtggga
+      421 catggtggta agaataactg tgcaaggcac cgggtttatc ggcctcaaat gcactccgcg
+      481 cccacgttac aagtggtgta tggcggtgct gttgctgcct gctcgtggct gggtctgatt
+      541 gtcgtgtcgc ctgcgcaaag tgggcccggc agtggctcga cccgagatgg gtagtggatg
+      601 gtgctgtctg tgtggagtgt ggtgggccta atagtcagtg gtgtagtggt agacgagcta
+      661 cccgacccgt cttga
+//
+
+LOCUS       MH924012                 675 bp    DNA     linear   INV 26-MAR-2019
+DEFINITION  Acanthobothrium wedli isolate 13CD 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH924012
+VERSION     MH924012.1
+KEYWORDS    .
+SOURCE      Acanthobothrium wedli
+  ORGANISM  Acanthobothrium wedli
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Revealing trophic transmission pathways of marine tapeworms
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30877439
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2018) Zoology Department, Otago University, P.O.
+            Box 56, Dunedin, Otago 9054, New Zealand
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Geneious v. v.8
+            Coverage              :: incomplete
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..675
+                     /organism="Acanthobothrium wedli"
+                     /mol_type="genomic DNA"
+                     /isolate="13CD"
+                     /isolation_source="spiral intestine"
+                     /host="Zearaja nasuta"
+                     /db_xref="taxon:2336765"
+                     /dev_stage="adult"
+                     /geo_loc_name="New Zealand:Otago"
+     rRNA            <1..>675
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accgcatgca ggtaaacggg tggcgtcaag ctgcaagcat ggaggattca gccggctagg
+       61 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattggatag tccactggta
+      121 aacggtgggc ccaaccgcaa ggttgggatg tgtgtaccgg gtgtgtgccg gagcgcgcta
+      181 tccgtctatg gactgtctag ccggtgcact ttctctgtgc tgacaccacg accggtggaa
+      241 ttgccagtct gctgtgtcca agtcgtactc ggtcggtcct tgtggccaac tgggtgcgat
+      301 cacaggcaaa ctcagtatac ggcgtagagg ggcttcggct cttttgcgtg ttatcggcta
+      361 ctggttgtca acgggctgcc tagtgtttgt tgtaaccggc acttgggcgg cctggtggga
+      421 catggtggta agaataactg tgcaaggcac cgggtttatc ggcctcaaat gcactccgcg
+      481 cccacgttac aagtggtgta tggcggtgct gttgctgcct gctcgtggct gggtctgatt
+      541 gtcgtgtcgc ctgcgcaaag tgggcccggc agtggctcga cccgagatgg gtagtggatg
+      601 gtgctgtctg tgtggagtgt ggtgggccta atagtcagtg gtgtagtggt agacgagcta
+      661 cccgacccgt cttga
+//
+
+LOCUS       MH924011                 675 bp    DNA     linear   INV 26-MAR-2019
+DEFINITION  Acanthobothrium wedli isolate 9CL 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH924011
+VERSION     MH924011.1
+KEYWORDS    .
+SOURCE      Acanthobothrium wedli
+  ORGANISM  Acanthobothrium wedli
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Revealing trophic transmission pathways of marine tapeworms
+  JOURNAL   Parasitol. Res. (2019) In press
+   PUBMED   30877439
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 675)
+  AUTHORS   Bennett,J., Jorge,F., Poulin,R. and Randhawa,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2018) Zoology Department, Otago University, P.O.
+            Box 56, Dunedin, Otago 9054, New Zealand
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Geneious v. v.8
+            Coverage              :: incomplete
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..675
+                     /organism="Acanthobothrium wedli"
+                     /mol_type="genomic DNA"
+                     /isolate="9CL"
+                     /isolation_source="spiral intestine"
+                     /host="Zearaja nasuta"
+                     /db_xref="taxon:2336765"
+                     /dev_stage="adult"
+                     /geo_loc_name="New Zealand:Otago"
+     rRNA            <1..>675
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 accgcatgca ggtaaacggg tggcgtcaag ctgcaagcat ggaggattca gccggctagg
+       61 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattggatag tccactggta
+      121 aacggtgggc ccaaccgcaa ggttgggatg tgtgtaccgg gtgtgtgccg gagcgcgcta
+      181 tccgtctatg gactgtctag ccggtgcact ttctctgtgc tgacaccacg accggtggaa
+      241 ttgccagtct gctgtgtcca agtcgtactc ggtcggtcct tgtggccaac tgggtgcgat
+      301 cacaggcaaa ctcagtatac ggcgtagagg ggcttcggct cttttgcgtg ttatcggcta
+      361 ctggttgtca acgggctgcc tagtgtttgt tgtaaccrgc acttgggcgg cctggtggga
+      421 catggtggta agaataactg tgcaaggcac cgggtttatc ggcctcaaat gcactccgcg
+      481 cccacgttac aagtggtgta tggcggtgct gttgctgcct gctcgtggct gggtctgatt
+      541 gtcgtgtcgc ctgcgcaaag tgggcccggc agtggctcga cccgagatgg gtagtggatg
+      601 gtgctgtctg tgtggagtgt ggtgggccta atagtcagtg gtgtagtggt agacgagcta
+      661 cccgacccgt cttga
+//
+
+LOCUS       MH729998                1256 bp    DNA     linear   INV 19-MAR-2019
+DEFINITION  Acanthobothrium margieae isolate SC133 28S large subunit ribosomal
+            RNA gene, partial sequence.
+ACCESSION   MH729998
+VERSION     MH729998.1
+KEYWORDS    .
+SOURCE      Acanthobothrium margieae
+  ORGANISM  Acanthobothrium margieae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1256)
+  AUTHORS   Cutmore,S.C., Cribb,T.H., Bennett,M.B. and Beveridge,I.
+  TITLE     Tetraphyllidean and onchoproteocephalidean cestodes of
+            elasmobranchs from Moreton Bay, Australia: description of two new
+            species and new records for seven described species
+  JOURNAL   Syst. Parasitol. 95 (8-9), 807-827 (2018)
+   PUBMED   30155596
+REFERENCE   2  (bases 1 to 1256)
+  AUTHORS   Cutmore,S.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-AUG-2018) School of Biological Sciences, The
+            University of Queensland, Gehrmann Laboratories, St Lucia, QLD
+            4067, Australia
+FEATURES             Location/Qualifiers
+     source          1..1256
+                     /organism="Acanthobothrium margieae"
+                     /mol_type="genomic DNA"
+                     /isolate="SC133"
+                     /host="Orectolobus ornatus"
+                     /db_xref="taxon:999285"
+                     /geo_loc_name="Australia: Moreton Bay, Queensland"
+     rRNA            <1..>1256
+                     /product="28S large subunit ribosomal RNA"
+ORIGIN      
+        1 tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag ttttgctgtt
+       61 aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccatccgaag tccagcattg
+      121 agtatggtca ctggaattgg cccagagagg gtgaaaggcc cgtacgggtg gaggttcaga
+      181 aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgggaat gcagcccaaa
+      241 gtgggtggta aactccatcc aaggctaaat actagcacga gtccgatagc gaacaagtac
+      301 cgtgagggaa agttgaaaag tactctgaaa agagagtaaa cagtacgtga aaccgcatgc
+      361 aggtaaacgg gtggcgtcaa gctgcaggcc cagaggattc aaccgattag gatgttgtgt
+      421 atgcgcctgg cgcatccatc agtcagatta tgataggata gtccactggt aaacggtggg
+      481 cccggccgca aggttgggat atgtgtaccg ggtggatgcc ggagcatgct attcgtctaa
+      541 ggactgtcta gtcggtgcac tttctctgtg gttgacacca cgaccggtgg tattgccagt
+      601 ctgctgtgtt caagtcgtat tcggtaggcc cttgtgacca actgggtgcg atcacaggca
+      661 aactcagtat acggcgtagg gttgtttcgg cattcttacg tgttatcggc tactggttgt
+      721 caacgggttg cctagtgttt gttgtaaccg acacttgggt agtctggtgg gacatggtgg
+      781 taagaataac tgtgcaaggc accggagtta gcggcctcaa atgcactctg cacccatgtt
+      841 acaagtggtg tatggtggtg ccattgctat ctgctcggtg ttgggtctga ttgtcgtgtc
+      901 gcctgcacaa agtaggcccg gcagtggctc gattcgagat ggatagtgga tggtgccatt
+      961 tgtatggagt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc tacccgaccc
+     1021 gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggcc ttacgaaacc
+     1081 caaaggcgca gtgaaagtaa agcttcgact tgtctcggag tgaggtgaga tcttgctgtt
+     1141 tctcgcatca gcctaatgcc agcatcaggc taagagcagt gagcgcatca ccggcccgtc
+     1201 ccatgatgtg gtcattggat gtctgcggtc atcgcctcgg tggtggccgt ggtgcc
+//
+
+LOCUS       MH729997                1256 bp    DNA     linear   INV 19-MAR-2019
+DEFINITION  Acanthobothrium margieae isolate SC113 28S large subunit ribosomal
+            RNA gene, partial sequence.
+ACCESSION   MH729997
+VERSION     MH729997.1
+KEYWORDS    .
+SOURCE      Acanthobothrium margieae
+  ORGANISM  Acanthobothrium margieae
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1256)
+  AUTHORS   Cutmore,S.C., Cribb,T.H., Bennett,M.B. and Beveridge,I.
+  TITLE     Tetraphyllidean and onchoproteocephalidean cestodes of
+            elasmobranchs from Moreton Bay, Australia: description of two new
+            species and new records for seven described species
+  JOURNAL   Syst. Parasitol. 95 (8-9), 807-827 (2018)
+   PUBMED   30155596
+REFERENCE   2  (bases 1 to 1256)
+  AUTHORS   Cutmore,S.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-AUG-2018) School of Biological Sciences, The
+            University of Queensland, Gehrmann Laboratories, St Lucia, QLD
+            4067, Australia
+FEATURES             Location/Qualifiers
+     source          1..1256
+                     /organism="Acanthobothrium margieae"
+                     /mol_type="genomic DNA"
+                     /isolate="SC113"
+                     /host="Orectolobus maculatus"
+                     /db_xref="taxon:999285"
+                     /geo_loc_name="Australia: Moreton Bay, Queensland"
+     rRNA            <1..>1256
+                     /product="28S large subunit ribosomal RNA"
+ORIGIN      
+        1 tagtaacggc gagtgaagag ggaaaagccc agcaccgaag cctgcggcag ttttgctgtt
+       61 aggcaatgtg gtgtttgggt cggctcgtgg gattgccact ccatccgaag tccagcattg
+      121 agtatggtca ctggaattgg cccagagagg gtgaaaggcc cgtacgggtg gaggttcaga
+      181 aatgtaaggc agttcaccag gccggcctta gagtcgggtt gtttgggaat gcagcccaaa
+      241 gtgggtggta aactccatcc aaggctaaat actagcacga gtccgatagc gaacaagtac
+      301 cgtgagggaa agttgaaaag tactctgaaa agagagtaaa cagtacgtga aaccgcatgc
+      361 aggtaaacgg gtggcgtcaa gctgcaggcc cagaggattc aaccgattag gatgttgtgt
+      421 atgcgcctgg cgcatccatc agtcagatta tgataggata gtccactggt aaacggtggg
+      481 cccggccgca aggttgggat atgtgtaccg ggtggatgcc ggagcatgct attcgtctaa
+      541 ggactgtcta gtcggtgcac tttctctgtg gttgacacca cgaccggtgg tattgccagt
+      601 ctgctgtgtt caagtcgtat tcggtaggcc cttgtgacca actgggtgcg atcacaggca
+      661 aactcagtat acggcgtagg gttgtttcgg cattcttacg tgttatcggc tactggttgt
+      721 caacgggttg cctagtgttt gttgtaaccg acacttgggt agtctggtgg gacatggtgg
+      781 taagaataac tgtgcaaggc accggagtta gcggcctcaa atgcactctg cacccatgtt
+      841 acaagtggtg tatggtggtg ccattgctat ctgctcggtg ttgggtctga ttgtcgtgtc
+      901 gcctgcacaa agtaggcccg gcagtggctc gattcgagat ggatagtgga tggtgccatt
+      961 tgtatggagt gtggtgggcc taatagtcag tggtgtagtg gtagacgagc tacccgaccc
+     1021 gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggcc ttacgaaacc
+     1081 caaaggcgca gtgaaagtaa agcttcgact tgtctcggag tgaggtgaga tcttgctgtt
+     1141 tctcgcatca gcctaatgcc agcatcaggc taagagcagt gagcgcatca ccggcccgtc
+     1201 ccatgatgtg gtcattggat gtctgcggtc atcgcctcgg tggtggccgt ggtgcc
+//
+
+LOCUS       KF685751                4156 bp    DNA     linear   INV 25-FEB-2014
+DEFINITION  Acanthobothrium santarosaliense isolate TE-136 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   KF685751
+VERSION     KF685751.1
+KEYWORDS    .
+SOURCE      Acanthobothrium santarosaliense
+  ORGANISM  Acanthobothrium santarosaliense
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 4156)
+  AUTHORS   Caira,J.N., Jensen,K., Waeschenbach,A., Olson,P.D. and
+            Littlewood,D.T.
+  TITLE     Orders out of chaos - molecular phylogenetics reveals the
+            complexity of shark and stingray tapeworm relationships
+  JOURNAL   Int. J. Parasitol. 44 (1), 55-73 (2014)
+   PUBMED   24275646
+REFERENCE   2  (bases 1 to 4156)
+  AUTHORS   Waeschenbach,A. and Olson,P.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-SEP-2013) Life Sciences, Natural History Museum,
+            Cromwell Road, London, England SW7 5BD, UK
+FEATURES             Location/Qualifiers
+     source          1..4156
+                     /organism="Acanthobothrium santarosaliense"
+                     /mol_type="genomic DNA"
+                     /isolate="TE-136"
+                     /host="Heterodontus mexicanus (BJ-300)"
+                     /specimen_voucher="LRP8300"
+                     /db_xref="taxon:1403057"
+                     /geo_loc_name="Mexico: Santa Rosalia, Baja California Sur"
+     rRNA            <1..>4156
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 acccgctgaa tttaagcata tcactaagcg gaggaaaaga aactaacaag gattccccta
+       61 gtaacggcga gtgaagaggg aaaagcccag caccgaagcc tgcggcagtt ttgctgttag
+      121 gcaatgtggt gtttgggtcg gctcgtggga ttgccactcc actcgaagtc cagcattgag
+      181 tatggtcact ggatttggcc cagagagggt gaaaggcccg tacgggtgga ggttcagaaa
+      241 tgaaaggcag ttcaccaggc cggccttaga gtcgggttgt ttgagaatgc agcccaaagt
+      301 gggtggtaaa ctccatccaa ggctaaatac tagcacgagt ccgatagcga acaagtaccg
+      361 tgagggaaag ttgaaaagta ctctgaagag agagtaaaca gtacgtgaaa ccgcatgcag
+      421 gtaaacgggt ggcgtcaagc tgcaagcatg gaggattcag ccggctagga tgttgtgtat
+      481 gcgcctggcg catccatcag tcagagtatg attggatagt ccactggtaa acggtgggcc
+      541 cggccgcaag gttgggatgt gtgtaccggg tgtgtgccgg agcacgctat ccgtctatgg
+      601 actgtctagc cggtgcactt tctctgtgct gacaccacga ccggtggaat tgccagtctg
+      661 ctgtgtccaa gtcgtactcg gtcggtcctt gtggccaact gggtgcgatc acaggcaaac
+      721 tcagtatacg gcgtagaggg gcttcggcac ttctgcgtgt tatcggctac tggttgtcaa
+      781 cgggccgcct agtgtttgtt gtaaccgaca cttgggcggc ctggtggggc atggtggtaa
+      841 gaataactgt gcaaggcacc gggtttatcg gcctcaaatg cactccgcgc ccacgttaca
+      901 agtggtgtat ggcggtgctg ttgctgcctg ctcgtggctg ggtctgattg tcgtgtcgcc
+      961 tgcgcaaagt gggcccggca gtggctcgac ccgagatggg tagtggatgg tgctgtctgt
+     1021 gtggagtgtg gtgggcctaa tagtcagtgg tgtagtggta gacgagctac ccgacccgtc
+     1081 ttgaaacacg gaccaaggag tttaacatgt atgcgagtca atgggcgtta cgaaacccaa
+     1141 aggcgcagtg aaagtgaagc tccgacttgt ctcggagtga ggtgagatcc tgctgttact
+     1201 cgcatcagcc taatgccagc atcaggctaa gagcagtggg cgcatcaccg gcccgtccca
+     1261 tgatgtggtc attggatgtc tgcggttgtt gcttcggcgg cggccgtggt gccagtgcgt
+     1321 catcggggcg gagcatgagc atacatgttg agacccgaaa gatggtgaac tatgcttgcg
+     1381 taggttgaag ccagaggaaa ctctggtgga ggaccgcagc gattctgacg tgcaaatcga
+     1441 tcgtcaaacg tgagcatagg ggcgaaagac taatcgaacc atctagtagc tggttccctc
+     1501 cgaagtttcc ctcaggatag ctggcactca ttcgcacaat cagttttatc cggtaaagcg
+     1561 aatgattaga ggtactgggt tcgaaacgag ctcaacctat tctcaaactt taaatgggtg
+     1621 agatgtccgg ctcgcctaat aggagtcggg cgttgaatgt gcgagtgcca agtgggccat
+     1681 ttttggtaag cagaactggc gctgtgggat gaaccaaacg ctcggttaag gtgcctaacg
+     1741 cgacgctcat gagacaccac aaaaggtgtt ggttaatata gacagcagga cggtggccat
+     1801 ggaagtcggc atccgctaag gagtgtgtaa caactcacct gccgaattga ccagccctga
+     1861 aaatggatgg cgctagagcg tcggacctat accgggccgt catcgcaagc tggactgttg
+     1921 gcgaatatgt atggtgtgag cggccgtgtc ttgtgtttgg ccgacatgta gtcatagtcc
+     1981 aggcaagtag gcgatggcga gtaggagggt cgccgtggtg agcgtggaag cctcgggcgt
+     2041 gagcctgggt ggagccgcca cgggtgcaga tcttggtggt agtagcaaat attcaagtga
+     2101 gaaccttgaa ggccgaggtg gagaagggtt ccatgggaac agcagttgac catgggtcag
+     2161 gcggtcctaa gcgatccggt gactcggtac agagtcgtgg ggtgccttgc ttgtgcttgt
+     2221 ttgtgtccgt atgctggcaa cccccggagc gaaagggaat cgggttaata ttctcgaccc
+     2281 tgcccacgga gattaggtgg tgtttggctt tcgggctggg catcaccaag cgcggtaacg
+     2341 caaccgaact cggagacgtc ggcgagagtt ccgggaagag ttttcttttc tttgtaagga
+     2401 tggctaccac ccctggaatc gggttgtccg gagatagggg tatcgcctcc gtaaagcacc
+     2461 acccctcttg tggtgtccgg aacgctcttg tcggcccttg aaaatccgag ggaggcatta
+     2521 tgattttcgt ggcagtccgt acccatatcc gcatcaggtc tccaaggtga acagcctctg
+     2581 gcactagaat aatgtaggta agggaagtcg gcatatttga tccgtaacct cggaagaagg
+     2641 attggctctg agggctgagt caaacaggct gggtaaagaa acgtgtacgc tcagcctacg
+     2701 gctggctagt aggctagctg gactgtggcc gtctgcggct tcggctgtgg gcatggcctg
+     2761 gaccggtggg ctaactggct ggaagtgggt agagtggatc gtgggcggac ccagctgtac
+     2821 gtgctttttg gagtgcgcct gctggtgcgc ggtcgttcac gcggctgtgc gcggtgggtg
+     2881 tggccttaag gcatttgttt ggcgcaaaac agccaactca gaactggcac ggacccgagg
+     2941 aatccgactg tctaattaaa acaaagcatt gcgatgtcta ctgattggtt ttgacgcaat
+     3001 gtgatttctg cccagtgctc tgaatgtcaa agtgaagaaa ttcaaccaag cgcgggtaaa
+     3061 cggcgggagt aactatgact ctcttaaggt agccaaatgc ctcgtcatct aattagtgac
+     3121 gcgcatgaat ggattaacga gattcctact gtccctatct actatctagc gaaaccacag
+     3181 ccaagggaac gggcttggca gaatcagcgg ggaaagaaga ccctgttgag cttgactcta
+     3241 gtccgacttt gtgaagagac atggcgggtg tagtaataag tgggagtccc agttccttcg
+     3301 ggtgctgggg cgacaatgaa agaccacttc catcatcgtt tctttactta ttcagtgaag
+     3361 cgggaaccag acaatatgaa acatattgac cttgaagcac gtgctggcgc attgagcact
+     3421 tcggtgtctt ggtgtgctgg catccttggt cgcagctgct tggccgtggt gtcggcagtg
+     3481 catgcttcgc tcgccgtggg ctctagggcc tgcggtcagt gggtgtgtgt tgctcgccgt
+     3541 ggtgttatca ggcagtttag cgacgtgcga cccgatctga agacattgtc aggcggggag
+     3601 tttgactggg gcggtacatc tgtcaaatcg taacgcaggt gtcccaaggt gagctcagcc
+     3661 aggacagaaa cctggcgtag agtaaaaggg caaaagctca cttgattttg attttcagta
+     3721 cgagtacaga ccgtgaaagc gtggcctatc gatccttttg atgatccgat attcagagtt
+     3781 tgaagcaaga ggtgtcagaa aagttaccac agggataact ggcttgtggc ggccaagcgt
+     3841 tcatagcgac gtcgcttttt gatccttcga tgtcggctct tcctatcatt gtgaagcaga
+     3901 attcaccaag cgttggattg ttcacccact aatagggaac gtgagctggg tttagaccgt
+     3961 cgtgagacag gttagtttta ccctactgat ggttatactg ttatacagtg aagtacaaac
+     4021 tggccgttgc aatggtaatc ctgtttagta cgagaggaac cgcaggttca gacatttggt
+     4081 acatgtgcct ggtcgatcgg ccaatggtgc gaagctacca tctgagggat taagactgaa
+     4141 cgcctctaag tcagaa
+//
+
+LOCUS       EF095264                4184 bp    DNA     linear   INV 21-SEP-2007
+DEFINITION  Acanthobothrium parviuncinatum 28S large subunit ribosomal RNA
+            gene, complete sequence.
+ACCESSION   EF095264
+VERSION     EF095264.1
+KEYWORDS    .
+SOURCE      Acanthobothrium parviuncinatum
+  ORGANISM  Acanthobothrium parviuncinatum
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 4184)
+  AUTHORS   Waeschenbach,A., Webster,B.L., Bray,R.A. and Littlewood,D.T.
+  TITLE     Added resolution among ordinal level relationships of tapeworms
+            (Platyhelminthes: Cestoda) with complete small and large subunit
+            nuclear ribosomal RNA genes
+  JOURNAL   Mol. Phylogenet. Evol. 45 (1), 311-325 (2007)
+   PUBMED   17485227
+REFERENCE   2  (bases 1 to 4184)
+  AUTHORS   Waeschenbach,A., Webster,B.L. and Littlewood,D.T.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (31-OCT-2006) Zoology, Natural History Museum, Cromwell
+            Road, London SW7 5BD, U.K.
+FEATURES             Location/Qualifiers
+     source          1..4184
+                     /organism="Acanthobothrium parviuncinatum"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:428414"
+     rRNA            1..4184
+                     /product="28S large subunit ribosomal RNA"
+                     /note="LSU"
+ORIGIN      
+        1 gccttaggtc gacccgctga atttaagcat atcactaagc ggaggaaaag aaactaacca
+       61 ggattcccct agtaacggcg agtgaagagg gaaaagccca gcaccgaagc ctgcggcagt
+      121 tttgctgtta ggcaatgtgg tgtttgggtc ggctcgtggg attgccactc cactcgaagt
+      181 ccagcattga gtatggtcac tggatttggc ccagagaggg tgaaaggccc gtccgggtgg
+      241 aggttcagac aagtaaggca gttcaccagg ccggccttag agtcgggttg tttgggaatg
+      301 cagcccaaag tgggtggtaa actccatcca aggctaaata ctagcacgag tccgatagcg
+      361 aacaagtacc gtgagggaaa gttgaaaagt actctgaaaa gagagtaaac agtacgtgaa
+      421 accgcatgca ggtaaacggg tggcgtcaag ctgcaagccc agaggattca gccggttagg
+      481 atgttgtgta tgcgcctggc gcatccatca gtcggagtat gattggatag tccactggta
+      541 aacggtgggc ccggccgcaa ggttgggatg tgtgtaccgg gtgtttgccg gagcacgcta
+      601 tccgtctggg gactgtctag ccggtgcact ttctctgtgg ctgacaccac gaccggtgga
+      661 actgccagtc tgctgtgtcc aagtcgtatt cggtaggtcc ttgtggccaa ctgggtgcga
+      721 tcacaggcaa actcagtata cggcgtaggg gtgcctcggt acttctgcgt gttatcggct
+      781 actggttgtc aacgggcggc cttgtgtttg ttgtaaccga cacatgggct gtctggtggg
+      841 gcatggtggt aagaataact gtgcagggca ccggatttat cggcctcaaa tgcactccgc
+      901 gcccatgtta caagtggtgc tatggcggtg ccgttgctgc ctgctcgatg ttgggtctga
+      961 ttgtcgtgtc gctcgcacaa agtgagcccg gcagtggctc gattcgtgat gggtagtgga
+     1021 tggtgctgtc agtgtggagt gtggtgggcc caatagtcag tggtgtagtg gtagacgagc
+     1081 tacccgaccc gtcttgaaac acggaccaag gagtttaaca tgtatgcgag tcaatgggct
+     1141 ttacgaaacc caaaggcgca gtgaaagtga agcctcgact tgtctcgggg tgaggtgaga
+     1201 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1261 ccggcccgtc ccatgatgtg gtcattggat ctctgcggtt gtcgcttcgg tggtggccgt
+     1321 ggtcccagtg cgtcatcggg gcggagcatg agcatacacg ttgagacccg aaagatggtg
+     1381 aactatgctt gcgtaggttg aagccagagg aaactctggt ggaggaccgc agcgattctg
+     1441 acgtgcaaat cgatcgtcaa acgtgagcat aggggcgaaa gactaatcga accatctagt
+     1501 agctggttcc ctccgaagtt tccctcagga tagctggcac tcattcgcat gatcagtttt
+     1561 atccggtaaa gcgaatgatt agaggtactg ggttcgaaac gagctcaacc tattctcaaa
+     1621 ctttaaatgg gtgagatgtc cggctcgcct aataggagtc gggcgttgaa tgtgcgagtg
+     1681 ccaagtgggc catttttggt aagcagaact ggcgctgtgg gttgaaccaa acgctcggtt
+     1741 aaggtgccta acgcgacgct catgagatac cacaaaaggt gttggttaat atagacagca
+     1801 ggacggtggc catggaagtc ggcatccgct aaggagtgtg taacaactca cctgccgaat
+     1861 tgaccagccc tgaaaatgga tggcgctgga gcgtcggacc tataccgggc cgtcatcgca
+     1921 agctgggctg ttggcgaata tgtatggtgt gagcggccgt gtcttgtgtt tggccgacat
+     1981 gtagtcgtag cccaggcaag gaagcgatgg cgagtaggag ggtcgccgtg gtgagcgtgg
+     2041 aagcctcggg cgtgagcctg ggtggagccg ccacgggtgc agatcttggt ggtagtagca
+     2101 aatattcaag tgagaacctt gaaggccgag gtggagaagg gttccatggg aacagcagtt
+     2161 gaccatgggt caggcggtcc taagcgatcc ggtgactcgg tacagagtcg tggggtgcct
+     2221 tgcatgtgta tcctgtgcat gtgtgtgtgt gtatgtatct gctggcagcc ccccggagcg
+     2281 aaagggaatc gggttaatat tctcgaccct gcccacggag attaggtggt gtttggcctc
+     2341 acggctgggc atcaccaggc gcggtaacgc aaccgaactc ggagacgtcg gcgagagttc
+     2401 cgggaagagt tttcttttct ttgtaaggat ggctaccacc cctggaatcg ggttgtccgg
+     2461 agataggggt atcgcctccg taaagcacca cccctcttgt ggtgtccgga acgctcttgt
+     2521 cggcccttga aaatccgagg gaggcattgt gattttcgtg gcagtccgta cccatatccg
+     2581 catcaggtct ccaaggtgaa cagcctctgg cactagaata atgtaggtaa gggaagtcgg
+     2641 catatttgat ccgtaacctc ggaaaaagga ttggctctga gggctgagtc aaacaggctg
+     2701 ggtaaagaaa cgtgttcgct cagcccgcgg ctggtcagtg ggctagctgg actgtggccg
+     2761 tctgcggctt cggctgtggg cttggtctgg accagtgggc taattggctg gaagtgggta
+     2821 gagtggatcg tgggcggacc cagctatacg tgctttttgg agtgtgcctg ctggtgtggt
+     2881 cgttcacgcg gctgcgcggt aggtgtggcc ttaaggcatt tgtttggcgc taaacagcca
+     2941 actcagaact ggcacggact cgaggaatcc gactgtctaa ttaaaacaaa gcattgcgat
+     3001 gtctgctgat tggttttgac gcaatgtgat ttctgcccag tgctctgaat gtcaaagtga
+     3061 agaaattcaa ccaagcgcgg gtaaacggcg ggagtaacta tgactctctt aaggtagcta
+     3121 aatgcctcgt catctaatta gtgacgcgca tgaatggatt aacgagattc ctactgtccc
+     3181 tatctactat ctagcgaaac cacagccaag ggaacgggct tggcagaatc agcggggaaa
+     3241 gaagaccctg ttgagcttga ctctagtccg actttgtgaa gagacatggc gggtgtagta
+     3301 ataagtggga gactcttggc cctcgggctc tgagacgaca atgaaagacc actcccatca
+     3361 tcgtttcttt acttattcag tgaagcggga aacagacaat atgaaacata ttgacattga
+     3421 agcacatgct ggcgcagtga gcacctcggt gtcttgctgg gtcggtatcc ttggtcgcaa
+     3481 ctgtctggcc gtggtgtcgg cagtgcattg ctttgctcgc cgtgggccct cgggtctgcg
+     3541 gtcagtgggt gtgtgctgct cgctgtggtg ttatcaggca ggtttggcga cgtgcgaccc
+     3601 gatctgaaga cattgtcagg cggggagttt gactggggcg gtacatctgt caaatcgtaa
+     3661 cgcaggtgtc ccaaggtgag ctcagccagg acagaaacct ggcgtagagt aaaagggcaa
+     3721 aagctcactt gattttgatt ttcagtacga gtacagaccg tgaaagcgtg gcctatcgat
+     3781 ccttttgatg atccgatatt cagagtttga agcaagaggt gtcagaaaag ttaccacagg
+     3841 gataactggc ttgtggcggc caagcgttca tagcgacgtc gctttttgat ccttcgatgt
+     3901 cggctcttcc tatcattgtg aagcagaatt caccaagcgt tggattgttc acccactaat
+     3961 agggaacgtg agctgggttt agaccgtcgt gagacaggtt agttttaccc tactgatggt
+     4021 taaactgttt aaacagtgaa gtacaaactg gccgttgtta tggtaatcct gtttagtacg
+     4081 agaggaaccg caggttcaga catttggtac atgtgcctgg tcgatcggcc aatggtgcga
+     4141 agctaccatc tgagggatta agactgaacg cctctaagtc agaa
+//
+
+LOCUS       GQ470124                1157 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-272-16 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470124
+VERSION     GQ470124.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-272-16
+  ORGANISM  Acanthobothrium sp. MS05-272-16
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1157)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1157)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1157
+                     /organism="Acanthobothrium sp. MS05-272-16"
+                     /mol_type="genomic DNA"
+                     /host="Paralichthys lethostigma"
+                     /specimen_voucher="MS05-272-16"
+                     /db_xref="taxon:723420"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1157
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ggctcgtggg actgccactc cactcgaagt ccagcattgg gtatggtcac tggatttggc
+       61 ccagagaggg tgaaaggccc gtacgggtgg aggttcagaa atgagaggca gttcaccagg
+      121 ccggccttag agtcgggttg tttgagaatg cagcccaaag tgggtggtaa actccatcca
+      181 aggctaaata ctagcacgag tccgatagcg aacaagtacc gtgagggaaa gttgaaaagt
+      241 actctgaaga gagagtaaac agtacgtgaa accgcatgca ggtaaacggg tggcgtcaag
+      301 ctgcaggcat ggaggattca gccggctagg gtgttgtgta tgcgcctggc gcatccatca
+      361 gtcggagtat gattgggtag tccactggta aacggtgggc ccggccgcaa ggctgggatg
+      421 tgtgtaccgg gtgtgtgccg gagcacgcta tccgtctatg gactgtctag ccggtgcact
+      481 ttctctgtgc cgacaccacg accggtggta ttgccagtct gctgtgtcca agtcgtgctt
+      541 ggtcggtcct tgtggccagc cgggtgcgat cacaggcaaa ctcagtatac ggcgtagggg
+      601 ggcttcggca cctctgcgtg ttatcggcta ctggttgtca acggattgcc tagtgtttgt
+      661 tgtaatcggc acttgggtgg ttcggtgggg catggtggta agaataactg tgcaaggcac
+      721 cgggtttatc ggcctcaaat gcactccgcg cccacattac aagtggtgta tggctgtgct
+      781 gttgctgcct gcttgtggct gggtctgatt gtcgtgtcgc ctgcgcaaag taggcccggc
+      841 agtggctcga cccgaggtgg gtagtggatg gtgcagtcag tgtggagtgt ggtgggccca
+      901 atagtcagtg gtgtagtggt agacgagcta cccgacccgt cttgaaacac ggaccaagga
+      961 gtttaacatg tgtgcaagtc aatgggcgtt acgaaaccca aaggcgcagt gaaagtgaag
+     1021 ctccgacttg tctcggggtg aggtgagatc ctgctgttac tcgcatcagc ctaatgccag
+     1081 catcaggcta agagcagtgg gcgcatcacc ggcccgtccc atgatgtggt cattggatgt
+     1141 ctgcggttgc tacttcg
+//
+
+LOCUS       GQ470123                1022 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-8 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470123
+VERSION     GQ470123.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-8
+  ORGANISM  Acanthobothrium sp. MS05-47-8
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1022)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1022)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1022
+                     /organism="Acanthobothrium sp. MS05-47-8"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-8"
+                     /db_xref="taxon:723428"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1022
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 gggttgtttg agaatgcagc ccaaagcggg tggtaaactc catccaaggc taaatacaag
+       61 cacgagtccg atagcgaaca agtaccgtga gggaaagttg aaaagtactc tgaagagaga
+      121 gtaaacagta cgtgaaaccg catgcaggta aacgggtggc gtcaagctgc aagcgcaggg
+      181 gattcagccg gctaggatgt tgtgtatgtg cctggcgcat ccatcagtca gagtatgatt
+      241 ggatagtcca ctggtaaacg gtgggcccgg ccgcaaggct gggatgtgtg taccgggtgt
+      301 gtgccggagc atgctatccg tctatggact gtctagccgg tgcactttct ctgtgctgac
+      361 accacgaccg gtggcattgc cagtctgctg tgtccaagtc gtgttcggtc ggtcctcgtg
+      421 gccaactgga tgcgatcaca ggcaaactca gtatacggcg tagaggggct tcggcacttc
+      481 tgcgtgttat cggctactgg ttgtcaacgg gctacctagt gtttgttgta accggcactt
+      541 gggtagtctg gtgggacatg gtggtaagaa taactgtgca aggcaccggg ttgagcggcc
+      601 tcaaatgcac tctgcccgcg cgttacaagc ggttatggcg gtgctgttgc tgcctgctcg
+      661 tggctgggtc tgactgtcgt gtcgcctgcg caaagtgggc ccggcagtgg ctcgacccga
+      721 ggtgggtagt ggatggtgct gtctgtgtgg agtgtggtgg gcctcatagt ctgtggtgta
+      781 gtggtagacg agctacccga cccgtcttga aacacggacc aaggagttca acatgtatgc
+      841 aagtcaaagg gcgttacgaa acccaaaggc gcagtgaaag tgaagctccg acttgtctcg
+      901 gggtgaggtg agatcctgct gttactcgca tcagcctaat gccagcatca ggctaagagc
+      961 agtgggcgca tcaccggccc gtcccatgat gtggtcattg gatgtctgcg gtcgttgctt
+     1021 cg
+//
+
+LOCUS       GQ470122                 970 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-7 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470122
+VERSION     GQ470122.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-7
+  ORGANISM  Acanthobothrium sp. MS05-47-7
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 970)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 970)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..970
+                     /organism="Acanthobothrium sp. MS05-47-7"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-7"
+                     /db_xref="taxon:723427"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>970
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 aaggctaaat acaagcacga gtccgatagc gaacaagtac cgtgagggaa agttgaaaag
+       61 tactctgaag agagagtaaa cagtacgtga aaccgcatgc aggtaaacgg gtggcgtcaa
+      121 gctgcaagcg caggggattc agccggctag gatgttgtgt atgtgcctgg cgcatccatc
+      181 agtcagagta tgattggata gtccactggt aaacggtggg cccggccgca aggctgggat
+      241 gtgtgtaccg ggtgtgtgcc ggagcatgct atccgtctat ggactgtcta gccggtgcac
+      301 tttctctgtg ctgacaccac gaccggtggc attgccagtc tgctgtgtcc aagtcgtgtt
+      361 cggtcggtcc tcgtggccaa ctggatgcga tcacaggcaa actcagtata cggcgtagag
+      421 gggcttcggc acttctgcgt gttatcggct actggttgtc aacgggctac ctagtgtttg
+      481 ttgtaaccgg cacttgggta gtctggtggg acatggtggt aagaataact gtgcaaggca
+      541 ccgggttgag cggcctcaaa tgcactctgc ccgcgcgtta caagcggtta tggcggtgct
+      601 gttgctgcct gctcgtggct gggtctgact gtcgtgtcgc ctgcgcaaag tgggcccggc
+      661 agtggctcga cccgaggtgg gtagtggatg gtgctgtctg tgtggagtgt ggtgggcctc
+      721 atagtctgtg gtgtagtggt agacgagcta cccgacccgt cttgaaacac ggaccaagga
+      781 gttcaacatg tatgcaagtc aaagggcgtt acgaaaccca aaggcgcagt gaaagtgaag
+      841 ctccgacttg tctcggggtg aggtgagatc ctgctgttac tcgcatcagc ctaatgccag
+      901 catcaggcta agagcagtgg gcgcatcacc ggcccgtccc atgatgtggt cattggatgt
+      961 ctgcggtcgt
+//
+
+LOCUS       GQ470121                1244 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-568-1 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470121
+VERSION     GQ470121.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-568-1
+  ORGANISM  Acanthobothrium sp. MS05-568-1
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1244)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1244)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1244
+                     /organism="Acanthobothrium sp. MS05-568-1"
+                     /mol_type="genomic DNA"
+                     /host="Cynoscion nebulosus"
+                     /specimen_voucher="MS05-568-1"
+                     /db_xref="taxon:723429"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1244
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 attcccctag taacggcgag tgaagaggga aaagcccagc accgaagcct gcggcagttt
+       61 tgctgttagg caatgtggtg tttgggtcgg ctcgtgggat tgccactcca ctcgaagtcc
+      121 agtattgagt atggtcactg gatttggccc agagagggtg agaggcccgt acgggtggag
+      181 gttcagaaaa gaaaggcagt tcaccaggcc ggccttagag tcgggttgtt tgagaatgca
+      241 gcccaaagtg ggtggtaaac tccatccaag gctaaataca agcacgagtc cgatagcgaa
+      301 caagtaccgt gagggaaagt tgaaaagtac tctgaagaga gagtaaacag tacgtgaaac
+      361 cgcatgcagg taaacgggtg gcgtcaagct gcaagcattg aggattcagc cggttaggat
+      421 gttgtgtatg cgcctggcgc atccatcagt cagagtatga ttagatagtc cactggtaaa
+      481 cggtgggccc ggccgcaagg ttgggatatg tgtaccgggt gtgtgccgga gcatgctatc
+      541 tgtctatgga ctgtctagcc ggtgcacttt ctctgtgctg acaccacgac cggtggtatt
+      601 gccagtctgc tgtgtccaag tcgtattcgg taggtccttg tggccaactg ggtgcgatca
+      661 caggcaaact cagtatacgg cgtagggggg cttcggcact tctgcgtgtt atcggctact
+      721 ggttgtcaac gggccgccta gtgttccttg taacgggcac tcgggtggtc tggtggggca
+      781 tggtggtaag aataactgtg caaggcaccg gggttatcgg cctcaaatgc actccgcgcc
+      841 cacgttacaa gtggccatgg tggtgcggta gctgcctgct cggtgttggg tctgattgtc
+      901 gtgtcgcctg cgcaaagtgg gcccggcagt ggctcgactc gagatgggta gtgcgccgtg
+      961 ctgtctgtgt ggagtgtggt gggcctaata gtctgtggtg tagtggtaga cgagctaccc
+     1021 gacccgtctt gaaacacgga ccaaggagtt caacatgtat gcgagtcaat gggcgttacg
+     1081 aaacccaaag gcgcaatgaa agtaaagctc cgactcgtct cggagtgagg tgagatcctg
+     1141 ctgttactcg catcagccta atgccagcat caggctaaga gcagtgggcg catcaccggc
+     1201 ccgtcccatg atgtggtcat tggatttctg cggttgcatt tcgg
+//
+
+LOCUS       GQ470120                1249 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-16 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470120
+VERSION     GQ470120.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-16
+  ORGANISM  Acanthobothrium sp. MS05-47-16
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1249)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1249)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1249
+                     /organism="Acanthobothrium sp. MS05-47-16"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-16"
+                     /db_xref="taxon:723424"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1249
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ccaggattcc cctagtaacg gcgagtgaag agggaaaagc ccancaccga ancctgcggc
+       61 agttttgctg ttaggcaatg tggtgtttgg gtcggctcgt gggattgcca ctccactcga
+      121 agtccagtat tgagtatggt cactggattt ggcccanaga gggtgagagg cccgtacggg
+      181 tggaggttca gaaaagaaag gcagttcacc aggccggcct tagagtcggg ttgtttgaga
+      241 atgcagccca aagtgggtgg taaactccat ccaaggctaa atacaagcac gagtccgata
+      301 gcgaacaagt accgtgaggg aaagttgaaa agtactctga agagagagta aacagtacgt
+      361 gaaaccgcat gcaggtaaac gggtggcgtc aagctgcaag cattgaggat tcagccggtt
+      421 aggatgttgt gtatgcgcct ggcgcatcca tcagtcagag tatgattaga tagtccactg
+      481 gtaaacggtg ggcccggccg caaggttggg atatgtgtac cgggtgtgtg ccggagcatg
+      541 ctatctgtct atggactgtc tagccggtgc actttctctg tgctgacacc acgaccggtg
+      601 gtattgccag tctgctgtgt ccaagtcgta ttcggtaggt ccttgtggcc aactgggtgc
+      661 gatcacaggc aaactcagta tacggcgtag gggggcttcg gcacttctgc gtgttatcgg
+      721 ctactggttg tcaacgggcc gcctagtgtt ccttgtaacg ggcactcggg tggtctggtg
+      781 gggcatggtg gtaagaataa ctgtgcaagg caccggggtt atcggcctca aatgcactcc
+      841 gcgcccacgt tacaagtggc catggtggtg cggtagctgc ctgctcggtg ttgggtctga
+      901 ttgtcgtgtc gcctgcgcaa agtgggcccg gcagtggctc gactcgagat gggtagtgcg
+      961 ccgtgctgtc tgtgtggagt gtggtgggcc taatagtctg tggtgtagtg gtagacgagc
+     1021 tacccgaccc gtcttgaaac acggaccaag gagttcaaca tgtatgcgag tcaatgggcg
+     1081 ttacgaaacc caaaggcgca atgaaagtaa agctccgact cgtctcggag tgaggtgaga
+     1141 tcctgctgtt actcgcatca gcctaatgcc agcatcaggc taagagcagt gggcgcatca
+     1201 ccggcccgtc ccatgatgtg gtcattggat ttctgcggtt gcatttcgg
+//
+
+LOCUS       GQ470119                1253 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-15 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470119
+VERSION     GQ470119.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-15
+  ORGANISM  Acanthobothrium sp. MS05-47-15
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1253
+                     /organism="Acanthobothrium sp. MS05-47-15"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-15"
+                     /db_xref="taxon:723423"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1253
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaacaagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgctaggc aatgtggtgt ttgggtcggc tcgttggatt gccactccac
+      121 tcgaagtcca gtattgagta tggtcactgg atttggccca tagagggtga gaggcccgta
+      181 cgggtggagg ttcagaaatg aaaggcagtt caccaggccg gcctnagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatacaggt aaacgggtgg cgtcaagctg caagcattga ggattcagcc
+      421 ggctaggatg ttgtgtatgc gcctggcgca tccatcagtc agagtatgat tggatagtcc
+      481 actggtaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg tgtgccggag
+      541 catgctatcc gtcaatggac tgtctagccg gtgcactttc tctttgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt aggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtaggggggc ttcggcactt ctgcgtgtta
+      721 tcggctactg gttgtcaaca ggccgcctag tgttccttgt aacgggcact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg ggttatcggc ctcaaatgca
+      841 ctccgcgccc acgttacaag tggccatggt ggtgcggtag ctgcctgctc ggtgttgggt
+      901 ctgattgtcg tgtcgcctgc gcaaagtggg cccggcagtg gctcgactcg agatgggtag
+      961 tgcaccgtgc tgtctgtgtg gagtgtggtg ggcctaatag tctgtggtgt agtggtagac
+     1021 gagctacccg acccgtcttg aaacacggac caaggagttc aacatgtatg caagtcaatg
+     1081 ggcgttacga aacccaaagg cgcaatgaaa gtaaagctcc gactcgtctc ggagtgaggt
+     1141 gagatcctgc tgttactcgc atcagcctaa tgccagcatc aggctaagag cagtgggcgc
+     1201 atcaccggcc cgtcccatga tgtggtcatt ggatgtctgc ggctgcattt cgg
+//
+
+LOCUS       GQ470118                1246 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-14 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470118
+VERSION     GQ470118.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-14
+  ORGANISM  Acanthobothrium sp. MS05-47-14
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1246)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1246)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1246
+                     /organism="Acanthobothrium sp. MS05-47-14"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-14"
+                     /db_xref="taxon:723422"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1246
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ggattcccct agtaacggcg agtgaagagg gaaaagccca gcaccgaagc ctgcggcagt
+       61 tttgctgcta ggcaatgtgg tgtttgggtc ggctcgttgg attgccactc cactcgaagt
+      121 ccagtattga gtatggtcac tggatttggc ccatagaggg tgagaggccc gtacgggtgg
+      181 aggttcagaa atgaaaggca gttcaccagg ccggcctnag agtcgggttg tttgagaatg
+      241 cagcccaaag tgggtggtaa actccatcca aggctaaata caagcacgag tccgatagcg
+      301 aacaagtacc gtgagggaaa gttgaaaagt actctgaaga gagagtaaac agtacgtgaa
+      361 accgcataca ggtaaacggg tggcgtcaag ctgcaagcat tgaggattca gccggctagg
+      421 atgttgtgta tgcgcctggc gcatccatca gtcagagtat gattggatag tccactggta
+      481 aacggtgggc ccggccgcaa ggttgggata tgtgtaccgg gtgtgtgccg gagcatgcta
+      541 tccgtcaatg gactgtctag ccggtgcact ttctctttgc tgacaccacg accggtggta
+      601 ttgccagtct gctgtgtcca agtcgtattc ggtaggtcct tgtggccaac tgggtgcgat
+      661 cacaggcaaa ctcagtatac ggcgtagggg ggcttcggca cttctgcgtg ttatcggcta
+      721 ctggttgtca acaggccgcc tagtgttcct tgtaacgggc actcgggtgg tctggtgggg
+      781 catggtggta agaataactg tgcaaggcac cggggttatc ggcctcaaat gcactccgcg
+      841 cccacgttac aagtggccat ggtggtgcgg tagctgcctg ctcggtgttg ggtctgattg
+      901 tcgtgtcgcc tgcgcaaagt gggcccggca gtggctcgac tcgagatggg tagtgcaccg
+      961 tgctgtctgt gnggagtgtg gtgggcctaa tagtctgtgg tgtagtggta gacgagctac
+     1021 ccgacccgtc ttgaaacacg gaccaaggag ttcaacatgt atgcaagtca atgggcgtta
+     1081 cgaaacccaa aggcgcaatg aaagtaaagc tccgactcgt ctcggagtga ggtgagatcc
+     1141 tgctgttact cgcatcagcc taatgccagc atcaggctaa gagcagtggg cgcatcaccg
+     1201 gcccgtccca tgatgtggtc attggatgtc tgcggctgca tttcgg
+//
+
+LOCUS       GQ470117                1253 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-4 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470117
+VERSION     GQ470117.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-4
+  ORGANISM  Acanthobothrium sp. MS05-47-4
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1253
+                     /organism="Acanthobothrium sp. MS05-47-4"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-4"
+                     /db_xref="taxon:723426"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1253
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaacaagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgctaggc aatgtggtgt ttgggtcggc tcgttggatt gccactccac
+      121 tcgaagtcca gtattgagta tggtcactgg atttggccca tagagggtga gaggcccgta
+      181 cgggtggagg ttcagaaatg aaaggcagtt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatacaggt aaacgggtgg cgtcaagctg caagcattga ggattcagcc
+      421 ggctaggatg ttgtgtatgc gcctggcgca tccatcagtc agagtatgat tggatagtcc
+      481 actggtaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg tgtgccggag
+      541 catgctatcc gtcaatggac tgtctagccg gtgcactttc tctttgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt aggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtaggggggc ttcggcactt ctgcgtgtta
+      721 tcggctactg gttgtcaaca ggccgcctag tgttccttgt aacgggcact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg ggttatcggc ctcaaatgca
+      841 ctccgcgccc acgttacaag tggccatggt ggtgcggtag ctgcctgctc ggtgttgggt
+      901 ctgattgtcg tgtcgcctgc gcaaagtggg cccggcagtg gctcgactcg agatgggtag
+      961 tgcaccgtgc tgtctgtgtg gagtgtggtg ggcctaatag tctgtggtgt agtggtagac
+     1021 gagctacccg acccgtcttg aaacacggac caaggagttc aacatgtatg caagtcaatg
+     1081 ggcgttacga aacccaaagg cgcaatgaaa gtaaagctcc gactcgtctc ggagtgaggt
+     1141 gagatcctgc tgttactcgc atcagcctaa tgccagcatc aggctaagag cagtgggcgc
+     1201 atcaccggcc cgtcccatga tgtggtcatt ggatgtctgc ggctgcattt cgg
+//
+
+LOCUS       GQ470116                1253 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-47-3 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470116
+VERSION     GQ470116.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-47-3
+  ORGANISM  Acanthobothrium sp. MS05-47-3
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1253)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1253
+                     /organism="Acanthobothrium sp. MS05-47-3"
+                     /mol_type="genomic DNA"
+                     /host="Diplectrum formosum"
+                     /specimen_voucher="MS05-47-3"
+                     /db_xref="taxon:723425"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1253
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaacaagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgctaggc aatgtggtgt ttgggtcggc tcgttggatt gccactccac
+      121 tcgaagtcca gtattgagta tggtcactgg atttggccca tagagggtga gaggcccgta
+      181 cgggtggagg ttcagaaatg aaaggcagtt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatacaggt aaacgggtgg cgtcaagctg caagcattga ggattcagcc
+      421 ggctaggatg ttgtgtatgc gcctggcgca tccatcagtc agagtatgat tggatagtcc
+      481 actggtaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg tgtgccggag
+      541 catgctatcc gtcaatggac tgtctagccg gtgcactttc tctttgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt aggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtaggggggc ttcggcactt ctgcgtgtta
+      721 tcggctactg gttgtcaaca ggccgcctag tgttccttgt aacgggcact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg ggttatcggc ctcaaatgca
+      841 ctccgcgccc acgttacaag tggccatggt ggtgcggtag ctgcctgctc ggtgttgggt
+      901 ctgattgtcg tgtcgcctgc gcaaagtggg cccggcagtg gctcgactcg agatgggtag
+      961 tgcaccgtgc tgtctgtgtg gagtgtggtg ggcctaatag tctgtggtgt agtggtagac
+     1021 gagctacccg acccgtcttg aaacacggac caaggagttc aacatgtntg caagtcaatg
+     1081 ggcgttacga aacccaaagg cgcaatgaaa gtaaagctcc gactcgtctc ggagtgaggt
+     1141 gagatcctgc tgttactcgc atcagcctaa tgccagcatc aggctaagag cagtgggcgc
+     1201 atcaccggcc cgtcccatga tgtggtcatt ggatgtctgc ggctgcattt cgg
+//
+
+LOCUS       GQ470115                1235 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-218-1 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470115
+VERSION     GQ470115.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-218-1
+  ORGANISM  Acanthobothrium sp. MS05-218-1
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1235)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1235)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1235
+                     /organism="Acanthobothrium sp. MS05-218-1"
+                     /mol_type="genomic DNA"
+                     /host="Lagodon rhomboides"
+                     /specimen_voucher="MS05-218-1"
+                     /db_xref="taxon:723419"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1235
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaacaagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggc tcgtgggact gccactccgc
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaata aaaggcagtt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag ccctaagtgg gtggtaaact ccatccaagg ctaaatacta gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagcatgga ggattcagcc
+      421 ggctaggatg ttgtgtatgc gcctggcgca tccatcagtc agagtatgat tggatagtcc
+      481 actggtaaac ggtgggcccg gccgcaaggt tgggatgtgt gtaccgggtg tgtgccggag
+      541 cacgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggaattg ccagtctgct gtgtccaagt cgtactcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcgaactc agtatacggc gtaggggggc ttcggcactc ctgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgcttgttgt aaccggcact tgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg gtttatcggc ctcaaatgca
+      841 ctctgcgccc acgttacaag tggtgtatgg cggtgctgtt gctgcctgct cgtggctggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtgg gcccggcagt ggctcgaccc gaggtgggca
+      961 gtggatggtg gcgtctgtgc ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcaat
+     1081 gggcgttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggctaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggat
+//
+
+LOCUS       GQ470114                1104 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. MS05-272-17 28S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   GQ470114
+VERSION     GQ470114.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. MS05-272-17
+  ORGANISM  Acanthobothrium sp. MS05-272-17
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1104)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1104)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1104
+                     /organism="Acanthobothrium sp. MS05-272-17"
+                     /mol_type="genomic DNA"
+                     /host="Paralichthys lethostigma"
+                     /specimen_voucher="MS05-272-17"
+                     /db_xref="taxon:723421"
+                     /dev_stage="plerocercoid"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1104
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 taacaaggat tcccctagta acggcgagtg aagagggaaa agcccagcac cgaagcctgc
+       61 ggcagttttg ctgttaggca atgtggtgtt tgggtcggct cgtgggactg ccactccact
+      121 cgaagtccag cattgggtat ggtcactgga tttggcccag agagggtgaa aggcccgtac
+      181 gggtggaggt tcagaaatga gaggcagttc accaggccgg ccttagagtc gggttgtttg
+      241 agaatgcagc ccaaagtggg tggtaaactc catccaaggc taaatactag cacgagtccg
+      301 atagcgaaca agtaccgtga gggaaagttg aaaagtactc tgaagagaga gtaaacagta
+      361 cgtgaaaccg catgcaggta aacgggtggc gtcaagctgc aggcatggag gattcagccg
+      421 gctagggtgt tgtgtatgcg cctggcgcat ccatcagtcg gagtatgatt gggtagtcca
+      481 ctggtaaacg gtgggcccgg ccgcaaggct gggatgtgtg taccgggtgt gtgccggagc
+      541 acgctatccg tctatggact gtctagccgg tgcactttct ctgtgccgac accacgaccg
+      601 gtggtattgc cagtctgctg tgtccaagtc gtgcttggtc ggtccttgtg gccagccggg
+      661 tgcgatcaca ggcaaactca gtatacggcg taggggggct tcggcacctc tgcgtgttat
+      721 cggctactgg ttgtcaacgg attgcctagt gtttgttgta atcggcactt gggtggttcg
+      781 gtggggcatg gtggtaagaa taactgtgca aggcaccggg tttatcggcc tcaaatgcac
+      841 tccgcgccca cattacaagt ggtgtatggc tgtgctgttg ctgcctgctt gtggctgggt
+      901 ctgattgtcg tgtcgcctgc gcaaagtagg cccggcagtg gctcgacccg aggtgggtag
+      961 tggatggtgc agtcagtgtg gagtgtggtg ggcccaatag tcagtggtgt agtggtagac
+     1021 gagctacccg acccgtcttg aaacacggac caaggagttt aacatgtgtg caagtcaatg
+     1081 ggcgttacga aacccaaagg cgca
+//
+
+LOCUS       GQ470113                1188 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6C KJ-2010 voucher MS05-50-9 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470113
+VERSION     GQ470113.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6C KJ-2010
+  ORGANISM  Acanthobothrium sp. 6C KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1188)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1188)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1188
+                     /organism="Acanthobothrium sp. 6C KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-9"
+                     /db_xref="taxon:723418"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1188
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ttttgctgtt aggcaatgtg gtgtttgggt cggttcgtgg gattgccact ccactcgaag
+       61 tccagcattg agtatggtca ctggatttgg cccagagagg gtgaaaggcc cgtacgggtg
+      121 gaggttcaga aatgtaaggc aattcaccag gccggcctta gagtcgggtt gtttgagaat
+      181 gcagcccaaa gtgggtggta aactccatcc aaggctaaat acaagcacga gtccgatagc
+      241 gaacaagtac cgtgagggaa agttgaaaag tactctgaag agagagtaaa cagtacgtga
+      301 aaccgcatgc aggtaaacgg gtggcgtcaa gctgcaagct cagaggattc agccggttag
+      361 gatgttgtgt atgcgcctgg cgcatctatc agtcggagta tgattggata gtccactggc
+      421 aaacggtggg cccggccgca aggttgggat atgtgtaccg ggtgggtgcc ggagcatgct
+      481 atccgtctat ggactgtcta gccggtgcac tttctctgtg ctgacaccac gaccggtggt
+      541 attgccagtc tgctgtgtcc aagtcgtatt cggtcggtcc ttgtggccaa ctgggtgcga
+      601 tcacaggcaa actcagtata cggcgtagag gggtttcggc ttctttgcgt gttatcggct
+      661 actggttgtc aacgggctgc ctagtgtttg ttgtaaccga cactcgggtg gtctggtggg
+      721 gcatggtggt aagaataact gtgcaaggca ccggagttat cggcctcaaa tgcactctgc
+      781 gcccatgtta caagtggtgt atggcggcgc cgttgctgcc tgctcggtgt tgggtctgat
+      841 tgtcgtgtcg cctgcgcaaa gtaggcccgg cagtggctcg gctcgaggtg ggtagtggat
+      901 ggcgttgtct gtgtggagtg tggtgggcct aatagtcagt ggtgtagtgg tagacgagct
+      961 acccgacccg tcttgaaaca cggaccaagg agtttaacat gtatgcgagt cattgggctt
+     1021 tacgaaaccc aaaggcgcag tgaaagtgaa gcttcgactt gtctcggagt gaggtgagat
+     1081 cctgctgtta ctcgcatcag cctaatgcca gcatcaggca aagagcagtg ggcgcatcac
+     1141 cggcccgtcc catgatgtgg tcattggatg tctgcgttcg ttgcttcg
+//
+
+LOCUS       GQ470112                1254 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6B KJ-2010 voucher MS05-50-8 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470112
+VERSION     GQ470112.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6B KJ-2010
+  ORGANISM  Acanthobothrium sp. 6B KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1254
+                     /organism="Acanthobothrium sp. 6B KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-8"
+                     /db_xref="taxon:723417"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1254
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaaccagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggt tcgtgggatt gccactccac
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcaatt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagctcaga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tctatcagtc ggagtatgat tggatagtcc
+      481 actggcaaac ggtgggcccg gccgcaaggt ngggatatgt gtaccgggtg ggtgccggag
+      541 catgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtagaggggt ttcggcttct ttgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgtttgttgt aaccgacact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg agttatcggc ctcaaatgca
+      841 ctctgcgccc atgttacaag tggtgtatgg cggcgccgtt gctgcctgct cggtgttggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtag gcccggcagt ggctcggctc gaggtgggta
+      961 gtggatggcg ttgtctgtgt ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcatt
+     1081 gggctttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggcaaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggatgtctg cgttcgttgc ttcg
+//
+
+LOCUS       GQ470111                1254 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6A KJ-2010 voucher MS05-50-5 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470111
+VERSION     GQ470111.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6A KJ-2010
+  ORGANISM  Acanthobothrium sp. 6A KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1254
+                     /organism="Acanthobothrium sp. 6A KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-5"
+                     /db_xref="taxon:723416"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1254
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaaccagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggt tcgtgggatt gccactccac
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcaatt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagctcaga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tctatcagtc ggagtatgat tggatagtcc
+      481 actggcaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg ggtgccggag
+      541 catgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtagaggggt ttcggcttct ttgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgtttgttgt aaccgacact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg agttatcggc ctcaaatgca
+      841 ctctgcgccc atgttacaag tggtgtatgg cggcgccgtt gctgcctgct cggtgttggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtag gcccggcagt ggctcggctc gaggtgggta
+      961 gtggatggcg ttgtctgtgt ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcatt
+     1081 gggctttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggcaaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggatgtctg cgttcgttgc ttcg
+//
+
+LOCUS       GQ470110                1252 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6B KJ-2010 voucher MS05-50-7 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470110
+VERSION     GQ470110.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6B KJ-2010
+  ORGANISM  Acanthobothrium sp. 6B KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1252)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1252)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1252
+                     /organism="Acanthobothrium sp. 6B KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-7"
+                     /db_xref="taxon:723417"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1252
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaaccagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggt tcgtgggatt gccactccac
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcaatt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagctcaga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tctatcagtc ggagtatgat tggatagtcc
+      481 actggcaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg ggtgccggag
+      541 catgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtagaggggt ttcggcttct ttgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgtttgttgt aaccgacact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg agttatcggc ctcaaatgca
+      841 ctctgcgccc atgttacaag tggtgtatgg cggcgccgtt gctgcctgct cggtgttggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtag gcccggcagt ggctcggctc gaggtgggta
+      961 gtggatggcg ttgtctgtgt ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcatt
+     1081 gggctttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggcaaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggatgtctg cgttcgttgc tt
+//
+
+LOCUS       GQ470109                1254 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6A KJ-2010 voucher MS05-50-6 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470109
+VERSION     GQ470109.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6A KJ-2010
+  ORGANISM  Acanthobothrium sp. 6A KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1254
+                     /organism="Acanthobothrium sp. 6A KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-6"
+                     /db_xref="taxon:723416"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1254
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaaccagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggt tcgtgggatt gccactccac
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcaatt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagctcaga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tctatcagtc ggagtatgat tggatagtcc
+      481 actggcaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg ggtgccggag
+      541 catgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtagaggggt ttcggcttct ttgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgtttgttgt aaccgacact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg agttatcggc ctcaaatgca
+      841 ctctgcgccc atgttacaag tggtgtatgg cggcgccgtt gctgcctgct cggtgttggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtag gcccggcagt ggctcggctc gaggtgggta
+      961 gtggatggcg ttgtctgtgt ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcatt
+     1081 gggctttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggcaaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggatgtctg cgttcgttgc ttcg
+//
+
+LOCUS       GQ470108                1254 bp    DNA     linear   INV 02-MAR-2010
+DEFINITION  Acanthobothrium sp. 6A KJ-2010 voucher MS05-50-4 28S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   GQ470108
+VERSION     GQ470108.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 6A KJ-2010
+  ORGANISM  Acanthobothrium sp. 6A KJ-2010
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Characterization of a diversity of tetraphyllidean and
+            rhinebothriidean cestode larval types, with comments on host
+            associations and life-cycles
+  JOURNAL   Int. J. Parasitol. 40 (8), 889-910 (2010)
+   PUBMED   20026125
+REFERENCE   2  (bases 1 to 1254)
+  AUTHORS   Jensen,K. and Bullard,S.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-AUG-2009) Ecology and Evolutionary Biology and
+            Biodiversity Institute, University of Kansas, 1200 Sunnyside Ave.,
+            Lawrence, KS 66045, USA
+FEATURES             Location/Qualifiers
+     source          1..1254
+                     /organism="Acanthobothrium sp. 6A KJ-2010"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis say"
+                     /specimen_voucher="MS05-50-4"
+                     /db_xref="taxon:723416"
+                     /dev_stage="adult"
+                     /geo_loc_name="USA: northern Gulf of Mexico"
+     rRNA            <1..>1254
+                     /product="28S ribosomal RNA"
+                     /note="D1-D3 region"
+ORIGIN      
+        1 ctaaccagga ttcccctagt aacggcgagt gaagagggaa aagcccagca ccgaagcctg
+       61 cggcagtttt gctgttaggc aatgtggtgt ttgggtcggt tcgtgggatt gccactccac
+      121 tcgaagtcca gcattgagta tggtcactgg atttggccca gagagggtga aaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcaatt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacaa gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagctcaga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tctatcagtc ggagtatgat tggatagtcc
+      481 actggcaaac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg ggtgccggag
+      541 catgctatcc gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgtattcggt cggtccttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtagaggggt ttcggcttct ttgcgtgtta
+      721 tcggctactg gttgtcaacg ggctgcctag tgtttgttgt aaccgacact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg agttatcggc ctcaaatgca
+      841 ctctgcgccc atgttacaag tggtgtatgg cggcgccgtt gctgcctgct cggtgttggg
+      901 tctgattgtc gtgtcgcctg cgcaaagtag gcccggcagt ggctcggctc gaggtgggta
+      961 gtggatggcg ttgtctgtgt ggagtgtggt gggcctaata gtcagtggtg tagtggtaga
+     1021 cgagctaccc gacccgtctt gaaacacgga ccaaggagtt taacatgtat gcgagtcatt
+     1081 gggctttacg aaacccaaag gcgcagtgaa agtgaagctt cgacttgtct cggagtgagg
+     1141 tgagatcctg ctgttactcg catcagccta atgccagcat caggcaaaga gcagtgggcg
+     1201 catcaccggc ccgtcccatg atgtggtcat tggatgtctg cgttcgttgc ttcg
+//
+
+LOCUS       AF286953                1276 bp    DNA     linear   INV 13-JUN-2001
+DEFINITION  Acanthobothrium sp. 1 28S ribosomal RNA gene, partial sequence.
+ACCESSION   AF286953
+VERSION     AF286953.1
+KEYWORDS    .
+SOURCE      Acanthobothrium sp. 1
+  ORGANISM  Acanthobothrium sp. 1
+            Eukaryota; Metazoa; Spiralia; Lophotrochozoa; Platyhelminthes;
+            Cestoda; Eucestoda; Tetraphyllidea; Onchobothriidae;
+            Acanthobothrium.
+REFERENCE   1  (bases 1 to 1276)
+  AUTHORS   Olson,P.D., Littlewood,D.T., Bray,R.A. and Mariaux,J.
+  TITLE     Interrelationships and evolution of the tapeworms (Platyhelminthes:
+            Cestoda)
+  JOURNAL   Mol. Phylogenet. Evol. 19 (3), 443-467 (2001)
+   PUBMED   11399152
+REFERENCE   2  (bases 1 to 1276)
+  AUTHORS   Olson,P.D., Littlewood,D.T.J., Bray,R.A. and Mariaux,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-JUL-2000) Department of Zoology / Division of
+            Parasitic Worms, The Natural History Museum, Cromwell Road, London
+            SW7 5BD, U.K.
+FEATURES             Location/Qualifiers
+     source          1..1276
+                     /organism="Acanthobothrium sp. 1"
+                     /mol_type="genomic DNA"
+                     /host="Dasyatis longus"
+                     /db_xref="taxon:108291"
+                     /dev_stage="adult"
+                     /geo_loc_name="Mexico"
+     rRNA            <1..>1276
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 actaaccgga ttcccctagt aacggcgagt gaagagggaa gagcccagca ccgaagcctg
+       61 tggcagtttt gctgttaggc aatgtggtgt ttgggtcggc tcgtgggatt gccactccac
+      121 tcgaagtcca gtattgagta tggtcactgg atttggccca gagagggtga gaggcccgta
+      181 cgggtggagg ttcagaaatg taaggcagtt caccaggccg gccttagagt cgggttgttt
+      241 gagaatgcag cccaaagtgg gtggtaaact ccatccaagg ctaaatacag gcacgagtcc
+      301 gatagcgaac aagtaccgtg agggaaagtt gaaaagtact ctgaagagag agtaaacagt
+      361 acgtgaaacc gcatgcaggt aaacgggtgg cgtcaagctg caagcactga ggattcagcc
+      421 ggttaggatg ttgtgtatgc gcctggcgca tccatcagtc agagtatgat tggatagtcc
+      481 acaggtagac ggtgggcccg gccgcaaggt tgggatatgt gtaccgggtg tgtgccggag
+      541 catgctatct gtctatggac tgtctagccg gtgcactttc tctgtgctga caccacgacc
+      601 ggtggtattg ccagtctgct gtgtccaagt cgcattcggt aggtcgttgt ggccaactgg
+      661 gtgcgatcac aggcaaactc agtatacggc gtaggggggc ttcggcactt ctgcgtgtta
+      721 tcggctactg gctgtcaacg ggccgcctag tgttccttgt aacgggcact cgggtggtct
+      781 ggtggggcat ggtggtaaga ataactgtgc aaggcaccgg ggttatcggc ctcaaatgca
+      841 ctctgcgccc acgttacaag tggccatggc ggtgcggtag ctgcctgctc ggtgttgggt
+      901 ctgattgtcg tgtcgcctgc gcaaagtggg cccggcagtg gctcggctcg tgatgggtag
+      961 tgttctgtgc tgtctgtgtg gagtgtcgtg ggcctaatag tcagtggtgt agtggtagac
+     1021 gagctacccg acccgtcttg aaacacggac caaggagttc aacatgtgtg caagtcaatg
+     1081 ggccttacga aacccaaagg cgcaatgaaa gtaaagcttc gactcgtctc ggagtgaggt
+     1141 gagatcctgc tgttactcgc atcagcctaa tgccagcatc aggccaagag cagtgggcgc
+     1201 atcaccggcc cgtcccatcg cagtgtggtc attgrgatgt ctgcggttgc atttcggtgt
+     1261 ggccgtggtg ccagtg
+//
+
